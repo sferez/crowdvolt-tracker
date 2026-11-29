@@ -1,0 +1,105 @@
+{
+ "event": {
+  "bid_all_in": [
+   0
+  ],
+  "bidders": [
+   0
+  ],
+  "fair": [
+   null
+  ],
+  "high": [
+   43
+  ],
+  "last_sale": [
+   null
+  ],
+  "listings": [
+   6
+  ],
+  "tickets": [
+   9
+  ]
+ },
+ "stamps": [
+  "2026-11-29T04:47:21+00:00"
+ ],
+ "types": {
+  "GA (After 2AM)": {
+   "all_in": [
+    37
+   ],
+   "ask": [
+    35
+   ],
+   "ask_qty": [
+    2
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 1,
+   "listings": [
+    2
+   ],
+   "qty": [
+    3
+   ],
+   "uqid": "7ce239b5-a310-4034-8a95-3c91979bc05c"
+  },
+  "GA (Before 11PM)": {
+   "all_in": [
+    21
+   ],
+   "ask": [
+    20
+   ],
+   "ask_qty": [
+    2
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 1,
+   "listings": [
+    2
+   ],
+   "qty": [
+    3
+   ],
+   "uqid": "cf50116b-0452-4fe5-a10f-5e7e3baf57c9"
+  },
+  "General Admission": {
+   "all_in": [
+    37
+   ],
+   "ask": [
+    35
+   ],
+   "ask_qty": [
+    2
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 1,
+   "listings": [
+    2
+   ],
+   "qty": [
+    3
+   ],
+   "uqid": "62fadf8e-fff4-41cb-a26b-38743fb7bd1a"
+  }
+ }
+}
