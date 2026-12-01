@@ -1,0 +1,80 @@
+{
+ "event": {
+  "bid_all_in": [
+   0
+  ],
+  "bidders": [
+   0
+  ],
+  "fair": [
+   null
+  ],
+  "high": [
+   256
+  ],
+  "last_sale": [
+   null
+  ],
+  "listings": [
+   4
+  ],
+  "tickets": [
+   11
+  ]
+ },
+ "stamps": [
+  "2026-12-01T04:53:52+00:00"
+ ],
+ "types": {
+  "Backstage Dancing VIP": {
+   "all_in": [
+    255
+   ],
+   "ask": [
+    247
+   ],
+   "ask_qty": [
+    6
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 1,
+   "listings": [
+    2
+   ],
+   "qty": [
+    7
+   ],
+   "uqid": "8b8e870c-4fb0-4261-95f7-d155c03f5a79"
+  },
+  "General Admission": {
+   "all_in": [
+    186
+   ],
+   "ask": [
+    180
+   ],
+   "ask_qty": [
+    2
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 1,
+   "listings": [
+    2
+   ],
+   "qty": [
+    4
+   ],
+   "uqid": "7784fa81-ca61-4a15-89e4-d0da2f8d2c06"
+  }
+ }
+}
