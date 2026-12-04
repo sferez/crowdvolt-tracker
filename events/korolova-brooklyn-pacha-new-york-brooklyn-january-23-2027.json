@@ -3,9 +3,11 @@
   "bid_all_in": [
    0,
    0,
+   0,
    0
   ],
   "bidders": [
+   0,
    0,
    0,
    0
@@ -13,14 +15,17 @@
   "fair": [
    null,
    null,
+   null,
    null
   ],
   "high": [
    256,
    256,
+   255,
    255
   ],
   "last_sale": [
+   null,
    null,
    null,
    null
@@ -28,42 +33,50 @@
   "listings": [
    4,
    4,
+   6,
    6
   ],
   "tickets": [
    11,
    11,
+   16,
    16
   ]
  },
  "stamps": [
   "2026-12-01T04:53:52+00:00",
   "2026-12-01T11:43:12+00:00",
-  "2026-12-02T10:43:07+00:00"
+  "2026-12-02T10:43:07+00:00",
+  "2026-12-03T13:17:36+00:00"
  ],
  "types": {
   "Backstage Dancing VIP": {
    "all_in": [
     255,
     255,
+    254,
     254
    ],
    "ask": [
     247,
     247,
+    246,
     246
    ],
    "ask_qty": [
     6,
     6,
+    1,
     1
    ],
    "bid": [
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null
@@ -72,9 +85,11 @@
    "listings": [
     2,
     2,
+    2,
     2
    ],
    "qty": [
+    7,
     7,
     7,
     7
@@ -85,14 +100,17 @@
    "all_in": [
     186,
     186,
+    180,
     180
    ],
    "ask": [
     180,
     180,
+    174,
     174
    ],
    "ask_qty": [
+    2,
     2,
     2,
     2
@@ -100,9 +118,11 @@
    "bid": [
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null
@@ -111,11 +131,13 @@
    "listings": [
     2,
     2,
+    4,
     4
    ],
    "qty": [
     4,
     4,
+    9,
     9
    ],
    "uqid": "7784fa81-ca61-4a15-89e4-d0da2f8d2c06"

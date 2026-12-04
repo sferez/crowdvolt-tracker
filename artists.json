@@ -158,6 +158,22 @@
   "slug": "ame-2d1be",
   "spotify": null
  },
+ "ammo-avenue": {
+  "bio": "Ammo Avenue is the alias of Peruvian DJ and producer Sebastian Paul, who has become one of the most exciting names coming out of South America's house scene. His releases have landed on heavyweight labels like Hot Creations, Kaluki, Toolroom, Black Book Records, and Revival New York, with tracks like \"Serial Chiller,\" \"Hypnotica,\" and \"Vacil\u00f3n\" with Jungle Jack and Calussa. After touring across Europe, South America, and Central America, he's known for high-energy sets that blend bouncy tech house and minimal grooves with a touch of Latin flavor.",
+  "followers": 409,
+  "genres": [
+   "tech house",
+   "house",
+   "disco",
+   "electro"
+  ],
+  "img": "https://img.crowdvolt.com/965babb7-bb31-4c35-bd8c-3e3aa91a0b2b.jpg",
+  "instagram": "https://instagram.com/ammoavenue",
+  "monthly_listeners": null,
+  "name": "Ammo Avenue",
+  "slug": "ammo-avenue",
+  "spotify": "https://open.spotify.com/artist/2Ruz18KUgVaQXSbc6mqdOn"
+ },
  "anetha": {
   "bio": "Anetha is a Paris-based techno DJ and producer known for her fast, high-energy sets and powerful rave-driven sound. She blends hypnotic techno, acid, and trance influences to create intense, emotionally charged dancefloor moments. Anetha is also the founder of the label Mama Told Ya, which showcases forward-thinking techno and emerging artists.",
   "followers": 15282,
@@ -1025,6 +1041,38 @@
   "name": "Dixon",
   "slug": "dixon",
   "spotify": "https://open.spotify.com/artist/3wc57nV2fGEoM8x4xPK1O9"
+ },
+ "dj-holographic": {
+  "bio": "DJ Holographic's mission is to serve up a mix of musical cuisine that combines House, passionate R&B, Hip Hop, unreserved Disco, true Detroit Techno, and Motown. Join her as she concocts her next rhythmic dish. Having spent these past few years traveling the world and playing for crowds in Berlin, London, New York, Chicago, San Francisco, and Los Angeles, she has thrilled crowds on hallowed dance floors at Smart Bar, Panorama Bar, Output, and beyond. Featured in print by Mixmag, DJ Mag, and more, top tier DJs such as The Blessed Madonna and Carl Craig sing her praises regularly. 2020 saw the release of Holographic's debut EP \"Parallel Shifting\" on her own label Hitchhiker, with more releases to follow.",
+  "followers": 1181,
+  "genres": [
+   "house",
+   "techno",
+   "disco",
+   "deep house"
+  ],
+  "img": "https://img.crowdvolt.com/b88dd3dc-b160-4f6f-aa52-1c0d55add2eb.jpg",
+  "instagram": "https://www.instagram.com/djholographic",
+  "monthly_listeners": null,
+  "name": "DJ Holographic",
+  "slug": "dj-holographic",
+  "spotify": "https://open.spotify.com/artist/4PRhpvNBYt7YURb5VhEDox"
+ },
+ "dj-minx": {
+  "bio": "DJ Minx is the stage name of Jennifer Witcher, a Detroit house and techno legend whose career stretches back to the early '90s. She founded the Women on Wax collective and label to champion women in dance music, and her classic \"A Walk in the Park\" on Carl Craig's Planet E remains a beloved Detroit anthem. A longtime fixture at Movement and Detroit Love events worldwide, she plays soulful, joyful sets that weave deep house, funky grooves, and Detroit techno together with the warmth and authority of a true pioneer.",
+  "followers": 2060,
+  "genres": [
+   "house",
+   "techno",
+   "tech house",
+   "deep house"
+  ],
+  "img": "https://img.crowdvolt.com/54f46986-fac7-4996-9341-5ceb4e120f3e.jpg",
+  "instagram": "https://www.instagram.com/djminxwomenonwax",
+  "monthly_listeners": null,
+  "name": "DJ Minx",
+  "slug": "dj-minx",
+  "spotify": "https://open.spotify.com/artist/4PTQtiKISN5iGNpbRVv02B"
  },
  "dj-seinfeld": {
   "bio": "DJ Seinfeld (real name Armand Darius Anders Jakobsson) is a Swedish DJ and electronic music producer. He rose to prominence during the lo-fi house movement of the mid-2010s and has since developed a distinctive sound blending house with emotional, atmospheric elements. He\u2019s released acclaimed albums and EPs, founded the Young Ethics label, and performed at major clubs and festivals worldwide.",
@@ -4168,6 +4216,21 @@
   "monthly_listeners": null,
   "name": "Vintage Culture",
   "slug": "vintage-culture",
+  "spotify": null
+ },
+ "viot-43329": {
+  "bio": "Viot is the stage name of Lauro Viotti, a self-taught DJ and producer from Belo Horizonte, Brazil, who has quickly gained international recognition for a sound that fuses tech house with bossa nova, Brazilian hip-hop, and pop. Inspired by Jamie Jones, he's released on Hot Creations and Hellbent Records, collaborated with Vintage Culture and BaianaSystem, and earned support from BLOND:ISH and Carlita. His sets are high-energy and full of Brazilian swagger, rolling through groovy tech house and minimal with infectious rhythm.",
+  "followers": null,
+  "genres": [
+   "melodic techno",
+   "tech house",
+   "progressive house"
+  ],
+  "img": "https://img.crowdvolt.com/1a665c5a-fcf1-4389-8ee4-06c26a807da3.jpg",
+  "instagram": null,
+  "monthly_listeners": null,
+  "name": "VIOT",
+  "slug": "viot-43329",
   "spotify": null
  },
  "volkoder": {

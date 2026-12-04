@@ -20,9 +20,11 @@
    0,
    0,
    0,
+   0,
    0
   ],
   "bidders": [
+   0,
    0,
    0,
    0,
@@ -64,6 +66,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "high": [
@@ -86,9 +89,11 @@
    52,
    52,
    58,
+   58,
    58
   ],
   "last_sale": [
+   null,
    null,
    null,
    null,
@@ -130,6 +135,7 @@
    3,
    3,
    4,
+   4,
    4
   ],
   "tickets": [
@@ -151,6 +157,7 @@
    6,
    6,
    6,
+   8,
    8,
    8
   ]
@@ -175,7 +182,8 @@
   "2026-11-30T21:19:19+00:00",
   "2026-11-30T22:20:53+00:00",
   "2026-12-01T11:46:27+00:00",
-  "2026-12-02T10:45:54+00:00"
+  "2026-12-02T10:45:54+00:00",
+  "2026-12-03T13:20:53+00:00"
  ],
  "types": {
   "General Admission": {
@@ -199,6 +207,7 @@
     42,
     42,
     41,
+    41,
     41
    ],
    "ask": [
@@ -220,6 +229,7 @@
     40,
     40,
     40,
+    39,
     39,
     39
    ],
@@ -243,6 +253,7 @@
     4,
     4,
     1,
+    1,
     1
    ],
    "bid": [
@@ -265,9 +276,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -310,6 +323,7 @@
     3,
     3,
     4,
+    4,
     4
    ],
    "qty": [
@@ -332,12 +346,14 @@
     6,
     6,
     8,
+    8,
     8
    ],
    "uqid": "d2e3926e-93a6-4ad1-a409-38ade19af430"
   },
   "SKI LODGE VIP DJ TABLE (up to 10-12 Guests) $2000++ min spend": {
    "all_in": [
+    null,
     null,
     null,
     null,
@@ -379,9 +395,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
     null,
     null,
     null,
@@ -423,9 +441,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -468,9 +488,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "qty": [
+    0,
     0,
     0,
     0,
@@ -515,9 +537,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "ask": [
+    null,
     null,
     null,
     null,
@@ -559,6 +583,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid": [
@@ -581,9 +606,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -626,9 +653,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "qty": [
+    0,
     0,
     0,
     0,
@@ -673,9 +702,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "ask": [
+    null,
     null,
     null,
     null,
@@ -717,6 +748,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid": [
@@ -739,9 +771,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -784,9 +818,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "qty": [
+    0,
     0,
     0,
     0,
