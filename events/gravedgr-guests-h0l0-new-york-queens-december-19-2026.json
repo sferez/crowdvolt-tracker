@@ -319,6 +319,10 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
@@ -640,9 +644,17 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "fair": [
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -1282,7 +1294,11 @@
    45,
    43,
    45,
-   45
+   45,
+   45,
+   50,
+   50,
+   50
   ],
   "last_sale": [
    null,
@@ -1603,6 +1619,10 @@
    null,
    null,
    null,
+   31.0,
+   31.0,
+   31.0,
+   31.0,
    31.0
   ],
   "listings": [
@@ -1924,6 +1944,10 @@
    4,
    3,
    5,
+   2,
+   2,
+   2,
+   2,
    2
   ],
   "tickets": [
@@ -2245,6 +2269,10 @@
    5,
    4,
    6,
+   3,
+   3,
+   3,
+   3,
    3
   ]
  },
@@ -2567,11 +2595,19 @@
   "2026-11-30T22:17:30+00:00",
   "2026-12-01T11:42:42+00:00",
   "2026-12-02T10:42:41+00:00",
-  "2026-12-03T13:17:06+00:00"
+  "2026-12-03T13:17:06+00:00",
+  "2026-12-04T08:34:00+00:00",
+  "2026-12-04T17:54:26+00:00",
+  "2026-12-05T00:52:09+00:00",
+  "2026-12-05T08:58:30+00:00"
  ],
  "types": {
   "Artist\u2019s Guest": {
    "all_in": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -3211,9 +3247,17 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -3853,9 +3897,17 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -4496,9 +4548,17 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -5141,6 +5201,10 @@
     37,
     43,
     37,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
@@ -5462,6 +5526,10 @@
     35,
     41,
     35,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
@@ -5783,6 +5851,10 @@
     1,
     1,
     1,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
@@ -6104,9 +6176,17 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -6747,6 +6827,10 @@
     2,
     1,
     2,
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
@@ -7068,6 +7152,10 @@
     2,
     1,
     2,
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "uqid": "95144513-d2be-4bef-9d3a-9b4fdcaa7b6e"
@@ -7392,7 +7480,11 @@
     39,
     31,
     31,
-    39
+    39,
+    39,
+    43,
+    43,
+    43
    ],
    "ask": [
     null,
@@ -7713,7 +7805,11 @@
     37,
     30,
     30,
-    37
+    37,
+    37,
+    41,
+    41,
+    41
    ],
    "ask_qty": [
     null,
@@ -8034,6 +8130,10 @@
     2,
     1,
     1,
+    2,
+    2,
+    2,
+    2,
     2
    ],
    "bid": [
@@ -8355,6 +8455,10 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
@@ -8645,6 +8749,10 @@
     2,
     2,
     2,
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -8998,6 +9106,10 @@
     2,
     2,
     3,
+    2,
+    2,
+    2,
+    2,
     2
    ],
    "qty": [
@@ -9319,12 +9431,20 @@
     3,
     3,
     4,
+    3,
+    3,
+    3,
+    3,
     3
    ],
    "uqid": "1d3bd0ef-e3bc-45d1-8d53-c4c4f931c622"
   },
   "VIP": {
    "all_in": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -9964,9 +10084,17 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -10606,9 +10734,17 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -11249,9 +11385,17 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
