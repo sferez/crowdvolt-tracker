@@ -323,9 +323,13 @@
    0,
    0,
    0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
    0,
    0,
    0,
@@ -973,6 +977,8 @@
    null,
    null,
    null,
+   null,
+   null,
    null
   ],
   "high": [
@@ -1298,9 +1304,13 @@
    0,
    0,
    0,
+   0,
+   0,
    0
   ],
   "last_sale": [
+   null,
+   null,
    null,
    null,
    null,
@@ -1948,6 +1958,8 @@
    0,
    0,
    0,
+   0,
+   0,
    0
   ],
   "tickets": [
@@ -2270,6 +2282,8 @@
    5,
    8,
    12,
+   0,
+   0,
    0,
    0,
    0,
@@ -2599,11 +2613,15 @@
   "2026-12-04T08:33:27+00:00",
   "2026-12-04T17:53:51+00:00",
   "2026-12-05T00:51:37+00:00",
-  "2026-12-05T08:57:52+00:00"
+  "2026-12-05T08:57:52+00:00",
+  "2026-12-05T17:54:49+00:00",
+  "2026-12-05T23:58:44+00:00"
  ],
  "types": {
   "GA (Before 11PM)": {
    "all_in": [
+    null,
+    null,
     null,
     null,
     null,
@@ -3251,9 +3269,13 @@
     null,
     null,
     null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
     null,
     null,
     null,
@@ -3901,9 +3923,13 @@
     null,
     null,
     null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null,
     null,
     null,
@@ -4552,9 +4578,13 @@
     0,
     0,
     0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
     0,
     0,
     0,
@@ -5205,6 +5235,8 @@
     null,
     null,
     null,
+    null,
+    null,
     null
    ],
    "ask": [
@@ -5527,6 +5559,8 @@
     32,
     32,
     32,
+    null,
+    null,
     null,
     null,
     null,
@@ -5855,6 +5889,8 @@
     null,
     null,
     null,
+    null,
+    null,
     null
    ],
    "bid": [
@@ -6180,9 +6216,13 @@
     null,
     null,
     null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null,
     null,
     null,
@@ -6831,6 +6871,8 @@
     0,
     0,
     0,
+    0,
+    0,
     0
    ],
    "qty": [
@@ -7153,6 +7195,8 @@
     5,
     8,
     12,
+    0,
+    0,
     0,
     0,
     0,

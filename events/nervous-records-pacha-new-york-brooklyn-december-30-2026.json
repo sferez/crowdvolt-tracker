@@ -8,9 +8,15 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -28,9 +34,15 @@
    null,
    null,
    null,
+   null,
+   null,
+   null,
    null
   ],
   "high": [
+   104,
+   104,
+   104,
    104,
    104,
    104,
@@ -48,6 +60,9 @@
    null,
    null,
    null,
+   null,
+   null,
+   null,
    null
   ],
   "listings": [
@@ -58,6 +73,9 @@
    1,
    1,
    2,
+   2,
+   2,
+   2,
    2
   ],
   "tickets": [
@@ -67,6 +85,9 @@
    5,
    5,
    5,
+   6,
+   6,
+   6,
    6,
    6
   ]
@@ -79,11 +100,17 @@
   "2026-12-04T08:35:15+00:00",
   "2026-12-04T17:55:42+00:00",
   "2026-12-05T00:53:21+00:00",
-  "2026-12-05T08:59:50+00:00"
+  "2026-12-05T08:59:50+00:00",
+  "2026-12-05T17:56:44+00:00",
+  "2026-12-06T00:00:21+00:00",
+  "2026-12-06T07:14:59+00:00"
  ],
  "types": {
   "Backstage Dancing VIP": {
    "all_in": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -101,9 +128,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -121,6 +154,9 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
@@ -131,10 +167,16 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
-   "linked_count": 1,
+   "linked_count": 2,
    "listings": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -145,6 +187,9 @@
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -165,9 +210,15 @@
     104,
     104,
     104,
+    104,
+    104,
+    104,
     104
    ],
    "ask": [
+    100,
+    100,
+    100,
     100,
     100,
     100,
@@ -185,9 +236,15 @@
     5,
     5,
     5,
+    5,
+    5,
+    5,
     5
    ],
    "bid": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -205,9 +262,12 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
-   "linked_count": 1,
+   "linked_count": 2,
    "listings": [
     1,
     1,
@@ -215,6 +275,9 @@
     1,
     1,
     1,
+    2,
+    2,
+    2,
     2,
     2
    ],
@@ -225,6 +288,9 @@
     5,
     5,
     5,
+    6,
+    6,
+    6,
     6,
     6
    ],

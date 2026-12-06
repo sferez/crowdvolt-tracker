@@ -254,9 +254,15 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -766,9 +772,15 @@
    null,
    null,
    null,
+   null,
+   null,
+   null,
    null
   ],
   "high": [
+   68,
+   68,
+   68,
    68,
    68,
    68,
@@ -1278,6 +1290,9 @@
    null,
    null,
    null,
+   null,
+   null,
+   null,
    null
   ],
   "listings": [
@@ -1534,9 +1549,15 @@
    2,
    2,
    2,
+   2,
+   2,
+   2,
    2
   ],
   "tickets": [
+   3,
+   3,
+   3,
    3,
    3,
    3,
@@ -2047,11 +2068,17 @@
   "2026-12-04T08:33:20+00:00",
   "2026-12-04T17:53:43+00:00",
   "2026-12-05T00:51:29+00:00",
-  "2026-12-05T08:57:44+00:00"
+  "2026-12-05T08:57:44+00:00",
+  "2026-12-05T17:54:40+00:00",
+  "2026-12-05T23:58:37+00:00",
+  "2026-12-06T07:13:20+00:00"
  ],
  "types": {
   "GA (After 12AM)": {
    "all_in": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -2561,9 +2588,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -3073,9 +3106,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -3586,9 +3625,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -4101,9 +4146,15 @@
     58,
     58,
     58,
+    58,
+    58,
+    58,
     58
    ],
    "ask": [
+    56,
+    56,
+    56,
     56,
     56,
     56,
@@ -4613,6 +4664,9 @@
     2,
     2,
     2,
+    2,
+    2,
+    2,
     2
    ],
    "bid": [
@@ -4869,9 +4923,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -5382,9 +5442,15 @@
     2,
     2,
     2,
+    2,
+    2,
+    2,
     2
    ],
    "qty": [
+    3,
+    3,
+    3,
     3,
     3,
     3,
@@ -5897,9 +5963,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -6409,6 +6481,9 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
@@ -6665,9 +6740,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -7178,9 +7259,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
