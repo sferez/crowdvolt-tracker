@@ -326,9 +326,15 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -982,9 +988,15 @@
    null,
    null,
    null,
+   null,
+   null,
+   null,
    null
   ],
   "high": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -1638,6 +1650,9 @@
    null,
    null,
    null,
+   null,
+   null,
+   null,
    null
   ],
   "listings": [
@@ -1966,9 +1981,15 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "tickets": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -2623,11 +2644,17 @@
   "2026-12-05T09:02:40+00:00",
   "2026-12-05T17:59:37+00:00",
   "2026-12-06T00:02:59+00:00",
-  "2026-12-06T07:17:21+00:00"
+  "2026-12-06T07:17:21+00:00",
+  "2026-12-06T17:02:54+00:00",
+  "2026-12-06T23:17:27+00:00",
+  "2026-12-07T07:53:25+00:00"
  ],
  "types": {
   "General Admission": {
    "all_in": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -3281,9 +3308,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -3937,9 +3970,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -4594,9 +4633,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
