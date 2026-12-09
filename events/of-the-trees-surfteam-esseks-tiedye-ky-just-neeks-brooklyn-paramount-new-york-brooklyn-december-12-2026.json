@@ -1,0 +1,80 @@
+{
+ "event": {
+  "bid_all_in": [
+   19
+  ],
+  "bidders": [
+   1
+  ],
+  "fair": [
+   null
+  ],
+  "high": [
+   110
+  ],
+  "last_sale": [
+   93.0
+  ],
+  "listings": [
+   4
+  ],
+  "tickets": [
+   5
+  ]
+ },
+ "stamps": [
+  "2026-12-09T18:29:12+00:00"
+ ],
+ "types": {
+  "Balcony": {
+   "all_in": [
+    null
+   ],
+   "ask": [
+    null
+   ],
+   "ask_qty": [
+    null
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 4,
+   "listings": [
+    0
+   ],
+   "qty": [
+    0
+   ],
+   "uqid": "fe08a3ca-c34d-4be5-b437-2d26b5a75bb5"
+  },
+  "Floor": {
+   "all_in": [
+    93
+   ],
+   "ask": [
+    90
+   ],
+   "ask_qty": [
+    1
+   ],
+   "bid": [
+    20
+   ],
+   "bid_qty": [
+    2
+   ],
+   "linked_count": 8,
+   "listings": [
+    4
+   ],
+   "qty": [
+    5
+   ],
+   "uqid": "be4fda5b-b547-40d3-ab53-e2385a999b8d"
+  }
+ }
+}

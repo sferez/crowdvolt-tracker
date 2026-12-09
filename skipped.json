@@ -749,6 +749,11 @@
   "city": "Los Angeles",
   "state": "CA"
  },
+ "bolo-fox-theater-pomona-california-pomona-december-18-2026": {
+  "checked_at": "2026-12-09T18:23:32+00:00",
+  "city": "Pomona",
+  "state": "CA"
+ },
  "bolo-fox-theater-pomona-california-pomona-december-19-2026": {
   "checked_at": "2026-11-30T04:44:11+00:00",
   "city": "Pomona",
@@ -826,6 +831,11 @@
  },
  "boots-nye-concord-music-hall-illinois-chicago-december-31-2026": {
   "checked_at": "2026-12-01T04:49:17+00:00",
+  "city": "Chicago",
+  "state": "IL"
+ },
+ "boston-168-smoke-mirrors-illinois-chicago-december-18-2026": {
+  "checked_at": "2026-12-09T18:23:32+00:00",
   "city": "Chicago",
   "state": "IL"
  },
@@ -1208,6 +1218,11 @@
   "checked_at": "2026-09-11T04:46:27+00:00",
   "city": "North Hollywood",
   "state": "CA"
+ },
+ "cleopard2000-2hot2play-smoke-mirrors-illinois-chicago-december-19-2026": {
+  "checked_at": "2026-12-09T18:23:32+00:00",
+  "city": "Chicago",
+  "state": "IL"
  },
  "cloonee-and-miluhska-and-omar-and-vintage-culture-club-space-miami-florida-october-16-2026": {
   "checked_at": "2026-09-09T03:07:33+00:00",
@@ -2344,6 +2359,11 @@
   "city": "Miami",
   "state": "FL"
  },
+ "garvin-jimii-megusta-jolene-sound-room-florida-miami-december-17-2026": {
+  "checked_at": "2026-12-09T18:23:32+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "gaskin-serum-illinois-chicago-march-19-2027": {
   "checked_at": "2026-12-01T04:49:17+00:00",
   "city": "Chicago",
@@ -3054,6 +3074,11 @@
   "city": "Chicago",
   "state": "United States"
  },
+ "jay-jackson-smoke-mirrors-illinois-chicago-december-12-2026": {
+  "checked_at": "2026-12-09T18:23:32+00:00",
+  "city": "Chicago",
+  "state": "IL"
+ },
  "jay-pryor-nate-ash-sable-miami-florida-miami-november-7-2026": {
   "checked_at": "2026-11-07T04:43:31+00:00",
   "city": "Miami",
@@ -3364,6 +3389,11 @@
   "city": "Los Angeles",
   "state": "California"
  },
+ "kompany-w-drinkurwater-exchange-la-california-los-angeles-december-20-2026": {
+  "checked_at": "2026-12-09T18:23:32+00:00",
+  "city": "Los Angeles",
+  "state": "CA"
+ },
  "konstantin-sibold-halcyon-california-san-francisco-october-25-2026": {
   "checked_at": "2026-09-15T04:47:43+00:00",
   "city": "San Francisco",
@@ -3471,6 +3501,11 @@
  },
  "late-groove-caleb-jackson-sable-miami-florida-miami-november-17-2026": {
   "checked_at": "2026-11-18T04:43:32+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
+ "late-groove-frank-storm-sable-miami-florida-miami-december-22-2026": {
+  "checked_at": "2026-12-09T18:23:32+00:00",
   "city": "Miami",
   "state": "FL"
  },
@@ -5134,6 +5169,11 @@
   "city": "Miami",
   "state": "FL"
  },
+ "richard-finger-concord-music-hall-illinois-chicago-december-11-2026": {
+  "checked_at": "2026-12-09T18:23:32+00:00",
+  "city": "Chicago",
+  "state": "IL"
+ },
  "rinzen-audio-sf-november-27-2026": {
   "checked_at": "2026-11-12T04:43:46+00:00",
   "city": "San Francisco",
@@ -5599,6 +5639,11 @@
   "city": "Miami",
   "state": "FL"
  },
+ "side-quest-kemistry-florida-florida-33312-march-12-2027": {
+  "checked_at": "2026-12-09T18:23:32+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "sidepiece-avalon-saturday-october-3-los-angeles": {
   "checked_at": "2026-10-03T04:49:10+00:00",
   "city": "Los Angeles",
@@ -5642,6 +5687,11 @@
  "silva-bumpa-sound-nightclub-fri-sep-11-los-angeles": {
   "checked_at": "2026-09-09T03:10:18+00:00",
   "city": "Los Angeles",
+  "state": "CA"
+ },
+ "silver-panda-halcyon-california-san-francisco-december-27-2026": {
+  "checked_at": "2026-12-09T18:23:32+00:00",
+  "city": "San Francisco",
   "state": "CA"
  },
  "silvie-loto-jolene-sound-room-florida-miami-november-21-2026": {
@@ -5756,6 +5806,11 @@
  },
  "somma-b2b-yuma-le-yora-the-spotlight-california-los-angeles-december-31-2026": {
   "checked_at": "2026-11-26T04:43:32+00:00",
+  "city": "Los Angeles",
+  "state": "CA"
+ },
+ "sonara-new-years-eve-joezi-jenia-tarsol-randoree-origin-california-los-angeles-december-31-2026": {
+  "checked_at": "2026-12-09T18:23:32+00:00",
   "city": "Los Angeles",
   "state": "CA"
  },
