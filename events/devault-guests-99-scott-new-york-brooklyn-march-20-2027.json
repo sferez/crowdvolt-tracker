@@ -1,127 +1,199 @@
 {
  "event": {
   "bid_all_in": [
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
    0
   ],
   "fair": [
+   null,
+   null,
    null
   ],
   "high": [
+   0,
+   0,
    0
   ],
   "last_sale": [
+   null,
+   null,
    null
   ],
   "listings": [
+   0,
+   0,
    0
   ],
   "tickets": [
+   0,
+   0,
    0
   ]
  },
  "stamps": [
-  "2026-12-09T18:27:58+00:00"
+  "2026-12-09T18:27:58+00:00",
+  "2026-12-09T20:36:11+00:00",
+  "2026-12-10T09:23:37+00:00"
  ],
  "types": {
   "Artist\u2019s Guest": {
    "all_in": [
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
     0
    ],
    "uqid": "e01210ba-7de1-40ce-827a-80980607767b"
   },
   "GA (Before 11PM)": {
    "all_in": [
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
     0
    ],
    "uqid": "edf762d0-68c4-4382-be28-cb33779a5fd4"
   },
   "General Admission": {
    "all_in": [
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null
    ],
    "linked_count": 4,
    "listings": [
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
     0
    ],
    "uqid": "b8ca0cf3-4eae-48c7-b7a7-1ae219da4bfc"
   },
   "VIP": {
    "all_in": [
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
     0
    ],
    "uqid": "bda1344a-d2a3-4367-9e4b-2115b321863e"

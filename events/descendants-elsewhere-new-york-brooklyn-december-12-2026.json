@@ -1,77 +1,121 @@
 {
  "event": {
   "bid_all_in": [
-   0
+   0,
+   0,
+   38
   ],
   "bidders": [
-   0
+   0,
+   0,
+   2
   ],
   "fair": [
+   null,
+   null,
    null
   ],
   "high": [
-   52
+   52,
+   52,
+   0
   ],
   "last_sale": [
+   null,
+   null,
    null
   ],
   "listings": [
-   1
+   1,
+   1,
+   0
   ],
   "tickets": [
-   2
+   2,
+   2,
+   0
   ]
  },
  "stamps": [
-  "2026-12-09T18:27:56+00:00"
+  "2026-12-09T18:27:56+00:00",
+  "2026-12-09T20:36:09+00:00",
+  "2026-12-10T09:23:35+00:00"
  ],
  "types": {
   "GA (Anytime Entry)": {
    "all_in": [
-    52
+    52,
+    52,
+    null
    ],
    "ask": [
-    50
+    50,
+    50,
+    null
    ],
    "ask_qty": [
-    2
+    2,
+    2,
+    null
    ],
    "bid": [
-    null
+    null,
+    null,
+    40
    ],
    "bid_qty": [
-    null
+    null,
+    null,
+    1
    ],
    "linked_count": 1,
    "listings": [
-    1
+    1,
+    1,
+    0
    ],
    "qty": [
-    2
+    2,
+    2,
+    0
    ],
    "uqid": "8415deb8-213c-4450-8d61-eccad0883719"
   },
   "GA (Before 11:30PM)": {
    "all_in": [
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
     0
    ],
    "uqid": "6f2dc78c-ef05-48b9-8da2-c82b09ca88bd"
