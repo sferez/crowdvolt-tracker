@@ -1,102 +1,160 @@
 {
  "event": {
   "bid_all_in": [
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
    0
   ],
   "fair": [
+   null,
+   null,
    null
   ],
   "high": [
+   0,
+   0,
    0
   ],
   "last_sale": [
+   null,
+   null,
    null
   ],
   "listings": [
+   0,
+   0,
    0
   ],
   "tickets": [
+   0,
+   0,
    0
   ]
  },
  "stamps": [
-  "2026-12-10T20:16:09+00:00"
+  "2026-12-10T20:16:09+00:00",
+  "2026-12-11T03:19:37+00:00",
+  "2026-12-11T20:46:12+00:00"
  ],
  "types": {
   "GA (After 4AM)": {
    "all_in": [
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
     0
    ],
    "uqid": "ed44dd47-e30f-4c09-90ec-678f861d935c"
   },
   "GA (Before 12AM)": {
    "all_in": [
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
     0
    ],
    "uqid": "5194bef4-c57b-44b5-a735-6e14e32eb497"
   },
   "GA (Before 4AM)": {
    "all_in": [
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
     0
    ],
    "uqid": "727f6f12-9104-43bc-9a59-5974578ba5c1"

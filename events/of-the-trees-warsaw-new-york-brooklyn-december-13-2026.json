@@ -1,78 +1,122 @@
 {
  "event": {
   "bid_all_in": [
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
    0
   ],
   "fair": [
+   null,
+   null,
    null
   ],
   "high": [
-   0
+   0,
+   54,
+   54
   ],
   "last_sale": [
-   21.0
+   21.0,
+   21.0,
+   52.0
   ],
   "listings": [
-   0
+   0,
+   6,
+   5
   ],
   "tickets": [
-   0
+   0,
+   11,
+   10
   ]
  },
  "stamps": [
-  "2026-12-10T20:15:54+00:00"
+  "2026-12-10T20:15:54+00:00",
+  "2026-12-11T03:19:00+00:00",
+  "2026-12-11T20:45:36+00:00"
  ],
  "types": {
   "GA Balcony": {
    "all_in": [
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null
    ],
    "linked_count": 2,
    "listings": [
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
     0
    ],
    "uqid": "1be69035-0928-4f22-a509-4484a9925d27"
   },
   "GA Floor": {
    "all_in": [
-    null
+    null,
+    41,
+    37
    ],
    "ask": [
-    null
+    null,
+    39,
+    35
    ],
    "ask_qty": [
-    null
+    null,
+    2,
+    2
    ],
    "bid": [
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null
    ],
    "linked_count": 4,
    "listings": [
-    0
+    0,
+    6,
+    5
    ],
    "qty": [
-    0
+    0,
+    11,
+    10
    ],
    "uqid": "508816da-7d32-40c7-a62e-f99245656e6e"
   }

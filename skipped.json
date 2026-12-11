@@ -1054,6 +1054,21 @@
   "city": "San Francisco",
   "state": "CA"
  },
+ "camoufly-the-regency-ballroom-california-san-francisco-february-6-2027": {
+  "checked_at": "2026-12-11T21:23:02+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
+ "camoufly-the-roxy-california-los-angeles-february-11-2027": {
+  "checked_at": "2026-12-11T21:23:02+00:00",
+  "city": "Los Angeles",
+  "state": "CA"
+ },
+ "camoufly-the-roxy-california-los-angeles-february-12-2027": {
+  "checked_at": "2026-12-11T21:23:02+00:00",
+  "city": "Los Angeles",
+  "state": "CA"
+ },
  "carl-cox-carlita-nov-14-miami-club-space": {
   "checked_at": "2026-09-22T04:47:28+00:00",
   "city": "Miami",
@@ -5029,6 +5044,11 @@
   "city": " Los Angeles",
   "state": "CA"
  },
+ "polovich-the-trip-florida-florida-33132-december-12-2026": {
+  "checked_at": "2026-12-11T21:23:02+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "polyamor-berlin-feat-mika-heggemann-davyboi-casska-academy-la-california-los-angeles-december-4-2026": {
   "checked_at": "2026-11-20T04:43:37+00:00",
   "city": "Los Angeles",
@@ -6858,6 +6878,11 @@
   "checked_at": "2026-10-07T04:51:58+00:00",
   "city": "Miami",
   "state": "FL"
+ },
+ "yosuf-exchange-la-california-los-angeles-december-11-2026": {
+  "checked_at": "2026-12-11T21:23:02+00:00",
+  "city": "Los Angeles",
+  "state": "CA"
  },
  "yousuke-yukimatsu-aragon-ballroom-autumn-2026-tour-fri-oct-23-chicago": {
   "checked_at": "2026-09-09T03:10:18+00:00",
