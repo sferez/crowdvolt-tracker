@@ -1,53 +1,68 @@
 {
  "event": {
   "bid_all_in": [
+   0,
    0
   ],
   "bidders": [
+   0,
    0
   ],
   "fair": [
+   null,
    null
   ],
   "high": [
-   0
+   0,
+   26
   ],
   "last_sale": [
+   null,
    null
   ],
   "listings": [
-   0
+   0,
+   1
   ],
   "tickets": [
-   0
+   0,
+   2
   ]
  },
  "stamps": [
-  "2026-12-11T21:27:49+00:00"
+  "2026-12-11T21:27:49+00:00",
+  "2026-12-12T10:59:41+00:00"
  ],
  "types": {
   "General Admission": {
    "all_in": [
-    null
+    null,
+    26
    ],
    "ask": [
-    null
+    null,
+    25
    ],
    "ask_qty": [
-    null
+    null,
+    2
    ],
    "bid": [
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null
    ],
    "linked_count": 5,
    "listings": [
-    0
+    0,
+    1
    ],
    "qty": [
-    0
+    0,
+    2
    ],
    "uqid": "2fa9ae56-b77e-424a-8ac0-6f26c15cfe43"
   }

@@ -313,9 +313,11 @@
    0,
    0,
    0,
+   0,
    0
   ],
   "bidders": [
+   0,
    0,
    0,
    0,
@@ -943,6 +945,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "high": [
@@ -1258,9 +1261,11 @@
    31,
    31,
    31,
-   0
+   0,
+   47
   ],
   "last_sale": [
+   null,
    null,
    null,
    null,
@@ -1888,7 +1893,8 @@
    1,
    1,
    1,
-   0
+   0,
+   1
   ],
   "tickets": [
    0,
@@ -2203,7 +2209,8 @@
    3,
    3,
    3,
-   0
+   0,
+   1
   ]
  },
  "stamps": [
@@ -2519,7 +2526,8 @@
   "2026-12-09T20:39:38+00:00",
   "2026-12-10T09:26:48+00:00",
   "2026-12-11T03:19:35+00:00",
-  "2026-12-11T20:46:10+00:00"
+  "2026-12-11T20:46:10+00:00",
+  "2026-12-12T11:02:27+00:00"
  ],
  "types": {
   "GA (After 4AM)": {
@@ -2836,7 +2844,8 @@
     null,
     null,
     null,
-    null
+    null,
+    47
    ],
    "ask": [
     null,
@@ -3151,7 +3160,8 @@
     null,
     null,
     null,
-    null
+    null,
+    45
    ],
    "ask_qty": [
     null,
@@ -3466,9 +3476,11 @@
     null,
     null,
     null,
-    null
+    null,
+    1
    ],
    "bid": [
+    null,
     null,
     null,
     null,
@@ -3784,6 +3796,7 @@
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -4412,7 +4425,8 @@
     0,
     0,
     0,
-    0
+    0,
+    1
    ],
    "qty": [
     0,
@@ -4727,7 +4741,8 @@
     0,
     0,
     0,
-    0
+    0,
+    1
    ],
    "uqid": "b8270e52-9516-4f5c-9484-927d7aef1481"
   },
@@ -5045,9 +5060,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "ask": [
+    null,
     null,
     null,
     null,
@@ -5675,6 +5692,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid": [
@@ -5990,9 +6008,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -6621,6 +6641,7 @@
     0,
     0,
     0,
+    null,
     null
    ],
    "qty": [
@@ -6936,6 +6957,7 @@
     0,
     0,
     0,
+    null,
     null
    ],
    "uqid": "dce363f4-9135-4a28-a42e-c730cd91cf01"
@@ -7254,6 +7276,7 @@
     31,
     31,
     31,
+    null,
     null
    ],
    "ask": [
@@ -7569,6 +7592,7 @@
     30,
     30,
     30,
+    null,
     null
    ],
    "ask_qty": [
@@ -7884,6 +7908,7 @@
     3,
     3,
     3,
+    null,
     null
    ],
    "bid": [
@@ -8199,9 +8224,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -8830,6 +8857,7 @@
     1,
     1,
     1,
+    null,
     null
    ],
    "qty": [
@@ -9145,6 +9173,7 @@
     3,
     3,
     3,
+    null,
     null
    ],
    "uqid": "3b1879b6-077e-48e2-bcb9-760d33b2070e"
