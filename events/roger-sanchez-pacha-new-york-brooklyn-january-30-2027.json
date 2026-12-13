@@ -6,9 +6,13 @@
    0,
    0,
    0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
    0,
    0,
    0,
@@ -22,6 +26,8 @@
    null,
    null,
    null,
+   null,
+   null,
    null
   ],
   "high": [
@@ -30,9 +36,13 @@
    0,
    0,
    0,
-   0
+   0,
+   42,
+   42
   ],
   "last_sale": [
+   null,
+   null,
    null,
    null,
    null,
@@ -46,7 +56,9 @@
    0,
    0,
    0,
-   0
+   0,
+   1,
+   1
   ],
   "tickets": [
    0,
@@ -54,7 +66,9 @@
    0,
    0,
    0,
-   0
+   0,
+   2,
+   2
   ]
  },
  "stamps": [
@@ -63,11 +77,15 @@
   "2026-12-10T09:26:57+00:00",
   "2026-12-11T03:19:46+00:00",
   "2026-12-11T20:46:19+00:00",
-  "2026-12-12T11:02:37+00:00"
+  "2026-12-12T11:02:37+00:00",
+  "2026-12-13T02:47:04+00:00",
+  "2026-12-13T17:27:39+00:00"
  ],
  "types": {
   "Backstage Dancing VIP": {
    "all_in": [
+    null,
+    null,
     null,
     null,
     null,
@@ -81,9 +99,13 @@
     null,
     null,
     null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
     null,
     null,
     null,
@@ -97,9 +119,13 @@
     null,
     null,
     null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null,
     null,
     null,
@@ -114,9 +140,13 @@
     0,
     0,
     0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
     0,
     0,
     0,
@@ -133,7 +163,9 @@
     null,
     null,
     null,
-    null
+    null,
+    42,
+    42
    ],
    "ask": [
     null,
@@ -141,7 +173,9 @@
     null,
     null,
     null,
-    null
+    null,
+    40,
+    40
    ],
    "ask_qty": [
     null,
@@ -149,9 +183,13 @@
     null,
     null,
     null,
-    null
+    null,
+    2,
+    2
    ],
    "bid": [
+    null,
+    null,
     null,
     null,
     null,
@@ -160,6 +198,8 @@
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null,
     null,
     null,
@@ -174,7 +214,9 @@
     0,
     0,
     0,
-    0
+    0,
+    1,
+    1
    ],
    "qty": [
     0,
@@ -182,7 +224,9 @@
     0,
     0,
     0,
-    0
+    0,
+    2,
+    2
    ],
    "uqid": "c0b6eb4a-e48c-41d5-8fef-acfb7d853d04"
   }
