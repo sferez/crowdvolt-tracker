@@ -1344,6 +1344,11 @@
   "city": "Los Angeles",
   "state": "CA"
  },
+ "club-ratss-gabss-floyd-florida-miami-january-30-2027": {
+  "checked_at": "2026-12-14T21:34:09+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "club-space-presents-adam-port-open-air-73-west-flagler-street-florida-miami-december-5-2026": {
   "checked_at": "2026-11-04T04:43:50+00:00",
   "city": "Miami",
@@ -1756,6 +1761,11 @@
  },
  "dj-swisha-jolene-sound-room-florida-miami-january-30-2027": {
   "checked_at": "2026-12-01T04:49:17+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
+ "dj-tennis-jolene-sound-room-florida-miami-january-8-2027": {
+  "checked_at": "2026-12-14T21:34:09+00:00",
   "city": "Miami",
   "state": "FL"
  },
@@ -2196,6 +2206,11 @@
  },
  "felix-dickinson-monarch-fri-sep-18-san-francisco": {
   "checked_at": "2026-09-09T03:10:18+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
+ "feral-start-with-jstjr-extended-set-the-midway-california-san-francisco-december-31-2026": {
+  "checked_at": "2026-12-14T21:34:09+00:00",
   "city": "San Francisco",
   "state": "CA"
  },
@@ -3719,6 +3734,11 @@
   "city": "San Francisco",
   "state": "CA"
  },
+ "lee-foss-soul-clap-sable-miami-florida-miami-december-19-2026": {
+  "checked_at": "2026-12-14T21:34:09+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "lee-foss-vito-uk-andrea-quintero-edge-miami-florida-miami-december-4-2026": {
   "checked_at": "2026-11-25T04:43:41+00:00",
   "city": "Miami",
@@ -4119,6 +4139,11 @@
   "city": "Los Angeles",
   "state": "CA"
  },
+ "mass-signal-carista-monroe-chklte-sable-miami-florida-miami-december-18-2026": {
+  "checked_at": "2026-12-14T21:34:09+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "matias-aguayo-jolene-sound-room-florida-miami-january-1-2027": {
   "checked_at": "2026-12-01T04:49:17+00:00",
   "city": "Miami",
@@ -4192,6 +4217,11 @@
  "mestiza-presents-sacro-gloria-molina-grand-park-sat-nov-14-los-angeles": {
   "checked_at": "2026-09-24T04:47:56+00:00",
   "city": "Los Angeles",
+  "state": "CA"
+ },
+ "mesto-halcyon-california-san-francisco-february-13-2027": {
+  "checked_at": "2026-12-14T21:34:09+00:00",
+  "city": "San Francisco",
   "state": "CA"
  },
  "mgmt-dj-set-san-francisco-public-works": {
@@ -4518,6 +4548,11 @@
   "checked_at": "2026-11-13T04:43:28+00:00",
   "city": "Chicago",
   "state": "IL"
+ },
+ "new-years-eve-omri-sable-miami-florida-miami-december-31-2026": {
+  "checked_at": "2026-12-14T21:34:09+00:00",
+  "city": "Miami",
+  "state": "FL"
  },
  "new-years-eve-with-dabeull-dj-set-zeyzey-florida-miami-december-31-2026": {
   "checked_at": "2026-11-19T04:43:42+00:00",
@@ -4979,6 +5014,11 @@
   "city": "Los Angeles",
   "state": "CA"
  },
+ "patrick-topping-nate-ash-sable-miami-florida-miami-january-2-2027": {
+  "checked_at": "2026-12-14T21:34:09+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "patrick-topping-sound-nightclub-california-los-angeles-february-20-2027": {
   "checked_at": "2026-11-04T04:43:50+00:00",
   "city": "Los Angeles",
@@ -5173,6 +5213,11 @@
   "checked_at": "2026-11-07T04:43:31+00:00",
   "city": "Miami",
   "state": "FL"
+ },
+ "program-audio-smoke-mirrors-illinois-chicago-january-9-2027": {
+  "checked_at": "2026-12-14T21:34:09+00:00",
+  "city": "Chicago",
+  "state": "IL"
  },
  "proper-2027-san-diego-california-december-31-2026": {
   "checked_at": "2026-09-17T04:47:45+00:00",
@@ -5553,6 +5598,16 @@
   "checked_at": "2026-09-09T03:10:18+00:00",
   "city": "Chicago",
   "state": "IL"
+ },
+ "ruze-floyd-florida-miami-january-3-2027": {
+  "checked_at": "2026-12-14T21:34:09+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
+ "ruze-sound-nightclub-california-los-angeles-january-9-2027": {
+  "checked_at": "2026-12-14T21:34:09+00:00",
+  "city": "Los Angeles",
+  "state": "CA"
  },
  "ryan-elliot-danny-daze-jolene-sound-room-florida-miami-november-29-2026": {
   "checked_at": "2026-10-27T04:50:55+00:00",
@@ -6314,6 +6369,11 @@
   "city": "Miami",
   "state": "FL"
  },
+ "tal-fussman-innervisions-do-not-sit-on-the-furniture-florida-miami-beach-february-6-2027": {
+  "checked_at": "2026-12-14T21:34:09+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "tao-nightclub-worship-thursdays-bill-graham-civic-auditorium-california-san-francisco-november-14-2026": {
   "checked_at": "2026-11-06T04:43:28+00:00",
   "city": "San Francisco",
@@ -6577,6 +6637,11 @@
  "tom-and-collins-sound-nightclub-california-los-angeles-november-21-2026": {
   "checked_at": "2026-09-14T04:49:26+00:00",
   "city": "Los Angeles",
+  "state": "CA"
+ },
+ "tom-collins-halcyon-california-san-francisco-february-14-2027": {
+  "checked_at": "2026-12-14T21:34:09+00:00",
+  "city": "San Francisco",
   "state": "CA"
  },
  "tommy-phillips-cam-stockman-sound-nightclub-fri-dec-18-los-angeles": {

@@ -2125,6 +2125,21 @@
   "slug": "jungle",
   "spotify": null
  },
+ "justin-martin": {
+  "bio": "Justin Martin is an American DJ and producer from San Francisco, best known as a key artist on the Dirtybird label. His funky, bass-driven house sound blends quirky grooves with deep, dancefloor energy, earning him a strong reputation in the global house and tech-house scenes. He\u2019s a frequent performer at major festivals and club events worldwide.",
+  "followers": 14277,
+  "genres": [
+   "house",
+   "tech house",
+   "funky house"
+  ],
+  "img": "https://img.crowdvolt.com/64a02e64-5951-4a97-a509-7dd03d450946.jpg",
+  "instagram": "https://www.instagram.com/justinmartin",
+  "monthly_listeners": null,
+  "name": "Justin Martin",
+  "slug": "justin-martin",
+  "spotify": null
+ },
  "kaz-james": {
   "bio": "Melbourne-raised, London-based DJ and producer Kaz James came up through Australia's underground circuit before being handpicked by Frankie Knuckles to open his Ibiza shows, and has since become a fixture at some of the most storied clubs in dance music. His sound sits in the brooding, melodic end of house and techno, with releases on Sweat It Out, FFRR, Saved Records and his own imprint, and crossover hits including Not In Love, Paradise and Footprints. He's held a residency at Pacha Ibiza for over a decade, alongside his long-running Sunday residency at Scorpios Mykonos and a current Wednesday slot at Alemagou.",
   "followers": 5405,
@@ -2744,6 +2759,21 @@
   "monthly_listeners": null,
   "name": "Map.ache",
   "slug": "mapache-dff40",
+  "spotify": null
+ },
+ "marcel-dettmann": {
+  "bio": "Marcel Dettmann is a German DJ and producer closely associated with Berlin\u2019s Berghain and widely regarded as a defining figure in contemporary techno. Known for his stripped-back, industrial-leaning sound, Dettmann blends deep, hypnotic rhythms with raw, minimalist textures. His marathon sets and uncompromising underground aesthetic have made him one of the most respected names in global techno.",
+  "followers": 33647,
+  "genres": [
+   "techno",
+   "industrial techno",
+   "minimal techno"
+  ],
+  "img": "https://img.crowdvolt.com/22fa5e38-c8a0-4e25-a9bd-3808187ac77d.png",
+  "instagram": "https://www.instagram.com/marceldettmann",
+  "monthly_listeners": null,
+  "name": "Marcel Dettmann",
+  "slug": "marcel-dettmann",
   "spotify": null
  },
  "marco-carola": {

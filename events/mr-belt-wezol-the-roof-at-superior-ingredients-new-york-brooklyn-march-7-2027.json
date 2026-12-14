@@ -1,177 +1,227 @@
 {
  "event": {
   "bid_all_in": [
+   0,
    0
   ],
   "bidders": [
+   0,
    0
   ],
   "fair": [
+   null,
    null
   ],
   "high": [
+   0,
    0
   ],
   "last_sale": [
+   null,
    null
   ],
   "listings": [
+   0,
    0
   ],
   "tickets": [
+   0,
    0
   ]
  },
  "stamps": [
-  "2026-12-13T19:34:19+00:00"
+  "2026-12-13T19:34:19+00:00",
+  "2026-12-14T07:42:39+00:00"
  ],
  "types": {
   "All-In Pass (VIP)": {
    "all_in": [
+    null,
     null
    ],
    "ask": [
+    null,
     null
    ],
    "ask_qty": [
+    null,
     null
    ],
    "bid": [
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
     0
    ],
    "qty": [
+    0,
     0
    ],
    "uqid": "c4566dc4-1c6e-4ee2-8e59-5c25c636065a"
   },
   "Artist's Guest": {
    "all_in": [
+    null,
     null
    ],
    "ask": [
+    null,
     null
    ],
    "ask_qty": [
+    null,
     null
    ],
    "bid": [
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
     0
    ],
    "qty": [
+    0,
     0
    ],
    "uqid": "719479da-0370-4708-a57e-fecc828d520c"
   },
   "Express Pass": {
    "all_in": [
+    null,
     null
    ],
    "ask": [
+    null,
     null
    ],
    "ask_qty": [
+    null,
     null
    ],
    "bid": [
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
     0
    ],
    "qty": [
+    0,
     0
    ],
    "uqid": "52be8fab-bfbf-4b99-97b7-e342c3500322"
   },
   "GA (Before 5PM)": {
    "all_in": [
+    null,
     null
    ],
    "ask": [
+    null,
     null
    ],
    "ask_qty": [
+    null,
     null
    ],
    "bid": [
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null
    ],
    "linked_count": 2,
    "listings": [
+    0,
     0
    ],
    "qty": [
+    0,
     0
    ],
    "uqid": "7f97d1d4-800c-450c-b2c5-a66efb187a8d"
   },
   "Roof Admission": {
    "all_in": [
+    null,
     null
    ],
    "ask": [
+    null,
     null
    ],
    "ask_qty": [
+    null,
     null
    ],
    "bid": [
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null
    ],
    "linked_count": 4,
    "listings": [
+    0,
     0
    ],
    "qty": [
+    0,
     0
    ],
    "uqid": "38fb28c4-1afd-4312-abcf-810da03f0ce1"
   },
   "VIP": {
    "all_in": [
+    null,
     null
    ],
    "ask": [
+    null,
     null
    ],
    "ask_qty": [
+    null,
     null
    ],
    "bid": [
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
     0
    ],
    "qty": [
+    0,
     0
    ],
    "uqid": "60b461d2-bebf-43f8-a308-44dc9531f266"
