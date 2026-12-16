@@ -130,9 +130,11 @@
    0,
    0,
    0,
+   0,
    0
   ],
   "bidders": [
+   0,
    0,
    0,
    0,
@@ -394,6 +396,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "high": [
@@ -526,9 +529,11 @@
    0,
    0,
    0,
+   42,
    42
   ],
   "last_sale": [
+   null,
    null,
    null,
    null,
@@ -790,7 +795,8 @@
    0,
    0,
    0,
-   1
+   1,
+   2
   ],
   "tickets": [
    0,
@@ -922,7 +928,8 @@
    0,
    0,
    0,
-   2
+   2,
+   3
   ]
  },
  "stamps": [
@@ -1055,11 +1062,13 @@
   "2026-12-12T10:58:24+00:00",
   "2026-12-13T02:43:28+00:00",
   "2026-12-13T17:24:31+00:00",
-  "2026-12-14T07:40:47+00:00"
+  "2026-12-14T07:40:47+00:00",
+  "2026-12-15T04:56:18+00:00"
  ],
  "types": {
   "Artist's Guest": {
    "all_in": [
+    null,
     null,
     null,
     null,
@@ -1321,9 +1330,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
     null,
     null,
     null,
@@ -1585,9 +1596,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -1850,9 +1863,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "qty": [
+    0,
     0,
     0,
     0,
@@ -2117,9 +2132,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "ask": [
+    null,
     null,
     null,
     null,
@@ -2381,6 +2398,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid": [
@@ -2513,9 +2531,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -2778,9 +2798,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "qty": [
+    0,
     0,
     0,
     0,
@@ -3045,7 +3067,8 @@
     null,
     null,
     null,
-    42
+    42,
+    35
    ],
    "ask": [
     null,
@@ -3177,7 +3200,8 @@
     null,
     null,
     null,
-    40
+    40,
+    33
    ],
    "ask_qty": [
     null,
@@ -3309,9 +3333,11 @@
     null,
     null,
     null,
-    2
+    2,
+    1
    ],
    "bid": [
+    null,
     null,
     null,
     null,
@@ -3444,6 +3470,7 @@
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -3706,7 +3733,8 @@
     0,
     0,
     0,
-    1
+    1,
+    2
    ],
    "qty": [
     0,
@@ -3838,12 +3866,14 @@
     0,
     0,
     0,
-    2
+    2,
+    3
    ],
    "uqid": "e4dffb43-4707-4459-be9e-2461eb388d9d"
   },
   "Prime VIP Table Reservation For 10-12 People [Details Below]": {
    "all_in": [
+    null,
     null,
     null,
     null,
@@ -4105,9 +4135,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
     null,
     null,
     null,
@@ -4369,9 +4401,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -4634,9 +4668,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "qty": [
+    0,
     0,
     0,
     0,
@@ -4901,9 +4937,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "ask": [
+    null,
     null,
     null,
     null,
@@ -5165,6 +5203,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid": [
@@ -5297,9 +5336,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -5562,9 +5603,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "qty": [
+    0,
     0,
     0,
     0,

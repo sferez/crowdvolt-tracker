@@ -130,9 +130,11 @@
    0,
    0,
    0,
+   0,
    0
   ],
   "bidders": [
+   0,
    0,
    0,
    0,
@@ -394,9 +396,11 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "high": [
+   0,
    0,
    0,
    0,
@@ -658,6 +662,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "listings": [
@@ -790,9 +795,11 @@
    0,
    0,
    0,
+   0,
    0
   ],
   "tickets": [
+   0,
    0,
    0,
    0,
@@ -1055,11 +1062,13 @@
   "2026-12-12T10:59:45+00:00",
   "2026-12-13T02:44:33+00:00",
   "2026-12-13T17:25:31+00:00",
-  "2026-12-14T07:41:46+00:00"
+  "2026-12-14T07:41:46+00:00",
+  "2026-12-15T04:57:24+00:00"
  ],
  "types": {
   "GA (Before 11PM)": {
    "all_in": [
+    null,
     null,
     null,
     null,
@@ -1321,9 +1330,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
     null,
     null,
     null,
@@ -1585,9 +1596,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -1850,9 +1863,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "qty": [
+    0,
     0,
     0,
     0,
@@ -2117,9 +2132,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "ask": [
+    null,
     null,
     null,
     null,
@@ -2381,6 +2398,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid": [
@@ -2513,9 +2531,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -2778,9 +2798,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "qty": [
+    0,
     0,
     0,
     0,
@@ -3045,9 +3067,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "ask": [
+    null,
     null,
     null,
     null,
@@ -3309,6 +3333,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid": [
@@ -3441,9 +3466,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -3706,9 +3733,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "qty": [
+    0,
     0,
     0,
     0,

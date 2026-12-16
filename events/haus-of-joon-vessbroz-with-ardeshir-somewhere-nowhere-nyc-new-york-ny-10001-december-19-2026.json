@@ -7,9 +7,11 @@
    0,
    0,
    0,
+   0,
    0
   ],
   "bidders": [
+   0,
    0,
    0,
    0,
@@ -25,9 +27,11 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "high": [
+   50,
    50,
    50,
    50,
@@ -43,6 +47,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "listings": [
@@ -52,9 +57,11 @@
    1,
    1,
    1,
+   1,
    1
   ],
   "tickets": [
+   2,
    2,
    2,
    2,
@@ -71,11 +78,13 @@
   "2026-12-12T10:59:36+00:00",
   "2026-12-13T02:44:25+00:00",
   "2026-12-13T17:25:23+00:00",
-  "2026-12-14T07:41:40+00:00"
+  "2026-12-14T07:41:40+00:00",
+  "2026-12-15T04:57:17+00:00"
  ],
  "types": {
   "Couples Admission": {
    "all_in": [
+    50,
     50,
     50,
     50,
@@ -91,9 +100,11 @@
     48,
     48,
     48,
+    48,
     48
    ],
    "ask_qty": [
+    2,
     2,
     2,
     2,
@@ -109,9 +120,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -128,9 +141,11 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "qty": [
+    2,
     2,
     2,
     2,
@@ -149,9 +164,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "ask": [
+    null,
     null,
     null,
     null,
@@ -167,6 +184,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid": [
@@ -176,9 +194,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -195,9 +215,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "qty": [
+    0,
     0,
     0,
     0,
@@ -216,9 +238,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "ask": [
+    null,
     null,
     null,
     null,
@@ -234,6 +258,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid": [
@@ -243,9 +268,11 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null,
     null,
     null,
@@ -262,9 +289,11 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "qty": [
+    0,
     0,
     0,
     0,

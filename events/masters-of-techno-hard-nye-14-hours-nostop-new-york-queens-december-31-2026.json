@@ -1,102 +1,131 @@
 {
  "event": {
   "bid_all_in": [
+   0,
    0
   ],
   "bidders": [
+   0,
    0
   ],
   "fair": [
+   null,
    null
   ],
   "high": [
+   0,
    0
   ],
   "last_sale": [
+   null,
    null
   ],
   "listings": [
+   0,
    0
   ],
   "tickets": [
+   0,
    0
   ]
  },
  "stamps": [
-  "2026-12-14T21:39:19+00:00"
+  "2026-12-14T21:39:19+00:00",
+  "2026-12-15T04:58:02+00:00"
  ],
  "types": {
   "GA (After 6AM)": {
    "all_in": [
+    null,
     null
    ],
    "ask": [
+    null,
     null
    ],
    "ask_qty": [
+    null,
     null
    ],
    "bid": [
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
     0
    ],
    "qty": [
+    0,
     0
    ],
    "uqid": "f42a9f23-6e51-42e6-8ba7-57c35f6777d1"
   },
   "GA (Before 12AM)": {
    "all_in": [
+    null,
     null
    ],
    "ask": [
+    null,
     null
    ],
    "ask_qty": [
+    null,
     null
    ],
    "bid": [
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
     0
    ],
    "qty": [
+    0,
     0
    ],
    "uqid": "6ce94363-c49c-4cc4-b569-abedb5f39a5e"
   },
   "General Admission": {
    "all_in": [
+    null,
     null
    ],
    "ask": [
+    null,
     null
    ],
    "ask_qty": [
+    null,
     null
    ],
    "bid": [
+    null,
     null
    ],
    "bid_qty": [
+    null,
     null
    ],
    "linked_count": 2,
    "listings": [
+    0,
     0
    ],
    "qty": [
+    0,
     0
    ],
    "uqid": "c0785284-cdeb-4a30-9aac-66e0fc67d730"
