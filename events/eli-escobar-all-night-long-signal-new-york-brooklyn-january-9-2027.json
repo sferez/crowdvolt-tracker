@@ -2,65 +2,95 @@
  "event": {
   "bid_all_in": [
    0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
    0,
    0
   ],
   "fair": [
    null,
+   null,
+   null,
    null
   ],
   "high": [
+   0,
+   0,
    0,
    0
   ],
   "last_sale": [
    null,
+   null,
+   null,
    null
   ],
   "listings": [
    0,
+   0,
+   0,
    0
   ],
   "tickets": [
+   0,
+   0,
    0,
    0
   ]
  },
  "stamps": [
   "2026-12-14T21:38:44+00:00",
-  "2026-12-15T04:56:40+00:00"
+  "2026-12-15T04:56:40+00:00",
+  "2026-12-16T01:01:47+00:00",
+  "2026-12-16T12:14:51+00:00"
  ],
  "types": {
   "GA (Before 11PM)": {
    "all_in": [
     null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
     null,
     null
    ],
    "ask_qty": [
     null,
+    null,
+    null,
     null
    ],
    "bid": [
     null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null,
     null
    ],
    "linked_count": 1,
    "listings": [
     0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
     0,
     0
    ],
@@ -69,30 +99,44 @@
   "General Admission": {
    "all_in": [
     null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
     null,
     null
    ],
    "ask_qty": [
     null,
+    null,
+    null,
     null
    ],
    "bid": [
     null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
     null,
     null
    ],
    "linked_count": 4,
    "listings": [
     0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
     0,
     0
    ],
