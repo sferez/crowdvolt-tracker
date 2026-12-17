@@ -127,7 +127,10 @@
    0,
    0,
    0,
-   0
+   0,
+   30,
+   30,
+   30
   ],
   "bidders": [
    0,
@@ -256,9 +259,15 @@
    0,
    0,
    0,
-   0
+   0,
+   1,
+   1,
+   1
   ],
   "fair": [
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -514,9 +523,15 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "last_sale": [
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -772,9 +787,15 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "tickets": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -1031,11 +1052,17 @@
   "2026-12-14T07:44:41+00:00",
   "2026-12-15T05:00:38+00:00",
   "2026-12-16T01:05:45+00:00",
-  "2026-12-16T12:19:26+00:00"
+  "2026-12-16T12:19:26+00:00",
+  "2026-12-16T21:43:18+00:00",
+  "2026-12-17T02:17:22+00:00",
+  "2026-12-17T09:40:40+00:00"
  ],
  "types": {
   "GA (Before 6PM)": {
    "all_in": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -1291,9 +1318,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -1549,9 +1582,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -1808,9 +1847,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -2069,9 +2114,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -2327,6 +2378,9 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
@@ -2456,7 +2510,10 @@
     null,
     null,
     null,
-    null
+    null,
+    32,
+    32,
+    32
    ],
    "bid_qty": [
     null,
@@ -2585,7 +2642,10 @@
     null,
     null,
     null,
-    null
+    null,
+    2,
+    2,
+    2
    ],
    "linked_count": 6,
    "listings": [
@@ -2715,9 +2775,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
