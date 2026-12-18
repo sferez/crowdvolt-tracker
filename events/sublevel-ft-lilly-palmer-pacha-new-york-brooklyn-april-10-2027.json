@@ -1,77 +1,165 @@
 {
  "event": {
   "bid_all_in": [
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "fair": [
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "high": [
+   105,
+   105,
+   105,
+   105,
    105
   ],
   "last_sale": [
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "listings": [
+   1,
+   1,
+   1,
+   1,
    1
   ],
   "tickets": [
+   3,
+   3,
+   3,
+   3,
    3
   ]
  },
  "stamps": [
-  "2026-12-17T11:20:15+00:00"
+  "2026-12-17T11:20:15+00:00",
+  "2026-12-17T16:30:51+00:00",
+  "2026-12-17T21:11:29+00:00",
+  "2026-12-18T00:31:28+00:00",
+  "2026-12-18T06:30:33+00:00"
  ],
  "types": {
   "Backstage Dancing VIP": {
    "all_in": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 2,
    "listings": [
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "uqid": "9be556e5-5b80-4862-9a19-8fea92ea3b3e"
   },
   "General Admission": {
    "all_in": [
+    105,
+    105,
+    105,
+    105,
     105
    ],
    "ask": [
+    101,
+    101,
+    101,
+    101,
     101
    ],
    "ask_qty": [
+    3,
+    3,
+    3,
+    3,
     3
    ],
    "bid": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 4,
    "listings": [
+    1,
+    1,
+    1,
+    1,
     1
    ],
    "qty": [
+    3,
+    3,
+    3,
+    3,
     3
    ],
    "uqid": "ffac2e8d-d020-4a02-8ac1-dd67650ef9df"

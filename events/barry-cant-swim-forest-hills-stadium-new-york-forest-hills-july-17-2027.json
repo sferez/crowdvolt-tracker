@@ -1,0 +1,80 @@
+{
+ "event": {
+  "bid_all_in": [
+   0
+  ],
+  "bidders": [
+   0
+  ],
+  "fair": [
+   null
+  ],
+  "high": [
+   310
+  ],
+  "last_sale": [
+   null
+  ],
+  "listings": [
+   7
+  ],
+  "tickets": [
+   16
+  ]
+ },
+ "stamps": [
+  "2026-12-18T10:47:11+00:00"
+ ],
+ "types": {
+  "GA (Bowl)": {
+   "all_in": [
+    154
+   ],
+   "ask": [
+    149
+   ],
+   "ask_qty": [
+    2
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 1,
+   "listings": [
+    3
+   ],
+   "qty": [
+    5
+   ],
+   "uqid": "c3472cc0-68d5-4a08-b887-b4fa8abd8e05"
+  },
+  "GA (Floor)": {
+   "all_in": [
+    181
+   ],
+   "ask": [
+    175
+   ],
+   "ask_qty": [
+    4
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 1,
+   "listings": [
+    4
+   ],
+   "qty": [
+    11
+   ],
+   "uqid": "134a1618-982c-489b-a798-23bd8e4c5388"
+  }
+ }
+}
