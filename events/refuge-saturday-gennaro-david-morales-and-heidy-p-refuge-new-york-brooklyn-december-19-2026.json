@@ -19,6 +19,11 @@
    23,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
@@ -40,9 +45,19 @@
    1,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "fair": [
+   null,
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -82,7 +97,12 @@
    31,
    31,
    31,
-   0
+   0,
+   0,
+   44,
+   44,
+   44,
+   83
   ],
   "last_sale": [
    null,
@@ -103,7 +123,12 @@
    49.0,
    49.0,
    49.0,
-   49.0
+   49.0,
+   49.0,
+   49.0,
+   49.0,
+   27.0,
+   44.0
   ],
   "listings": [
    0,
@@ -124,7 +149,12 @@
    1,
    1,
    1,
-   0
+   0,
+   0,
+   2,
+   3,
+   1,
+   3
   ],
   "tickets": [
    0,
@@ -145,7 +175,12 @@
    1,
    1,
    1,
-   0
+   0,
+   0,
+   5,
+   6,
+   3,
+   3
   ]
  },
  "stamps": [
@@ -167,11 +202,21 @@
   "2026-12-17T16:30:19+00:00",
   "2026-12-17T21:10:56+00:00",
   "2026-12-18T00:30:59+00:00",
-  "2026-12-18T06:30:05+00:00"
+  "2026-12-18T06:30:05+00:00",
+  "2026-12-18T13:49:07+00:00",
+  "2026-12-18T18:49:24+00:00",
+  "2026-12-18T22:46:10+00:00",
+  "2026-12-19T02:03:23+00:00",
+  "2026-12-19T07:47:41+00:00"
  ],
  "types": {
   "GA (After 4AM)": {
    "all_in": [
+    null,
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -211,9 +256,19 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -253,9 +308,19 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -296,9 +361,19 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -341,7 +416,12 @@
     31,
     31,
     31,
-    null
+    null,
+    null,
+    null,
+    27,
+    null,
+    37
    ],
    "ask": [
     null,
@@ -362,7 +442,12 @@
     30,
     30,
     30,
-    null
+    null,
+    null,
+    null,
+    26,
+    null,
+    35
    ],
    "ask_qty": [
     null,
@@ -383,9 +468,19 @@
     1,
     1,
     1,
-    null
+    null,
+    null,
+    null,
+    1,
+    null,
+    1
    ],
    "bid": [
+    null,
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -407,6 +502,11 @@
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -447,7 +547,12 @@
     1,
     1,
     1,
-    0
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
    ],
    "qty": [
     0,
@@ -468,7 +573,12 @@
     1,
     1,
     1,
-    0
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
    ],
    "uqid": "b15b9623-28f3-437b-b5bd-46663a149c64"
   },
@@ -492,6 +602,11 @@
     null,
     null,
     null,
+    null,
+    null,
+    44,
+    44,
+    44,
     null
    ],
    "ask": [
@@ -513,6 +628,11 @@
     null,
     null,
     null,
+    null,
+    null,
+    42,
+    42,
+    42,
     null
    ],
    "ask_qty": [
@@ -534,6 +654,11 @@
     null,
     null,
     null,
+    null,
+    null,
+    3,
+    3,
+    3,
     null
    ],
    "bid": [
@@ -555,6 +680,11 @@
     24,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
@@ -574,6 +704,11 @@
     null,
     1,
     1,
+    null,
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null
@@ -598,6 +733,11 @@
     0,
     0,
     0,
+    0,
+    0,
+    1,
+    1,
+    1,
     0
    ],
    "qty": [
@@ -619,6 +759,11 @@
     0,
     0,
     0,
+    0,
+    0,
+    3,
+    3,
+    3,
     0
    ],
    "uqid": "770ffad4-8f69-4f83-9581-2260c61ac88e"
@@ -643,7 +788,12 @@
     null,
     null,
     null,
-    null
+    null,
+    null,
+    31,
+    26,
+    null,
+    47
    ],
    "ask": [
     null,
@@ -664,7 +814,12 @@
     null,
     null,
     null,
-    null
+    null,
+    null,
+    30,
+    25,
+    null,
+    45
    ],
    "ask_qty": [
     null,
@@ -685,9 +840,19 @@
     null,
     null,
     null,
-    null
+    null,
+    null,
+    2,
+    2,
+    null,
+    1
    ],
    "bid": [
+    null,
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -709,6 +874,11 @@
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -749,7 +919,12 @@
     0,
     0,
     0,
-    0
+    0,
+    0,
+    1,
+    1,
+    0,
+    2
    ],
    "qty": [
     null,
@@ -770,7 +945,12 @@
     0,
     0,
     0,
-    0
+    0,
+    0,
+    2,
+    2,
+    0,
+    2
    ],
    "uqid": "fa34407f-bd9c-4d8b-bf7e-6dac572385ca"
   }
