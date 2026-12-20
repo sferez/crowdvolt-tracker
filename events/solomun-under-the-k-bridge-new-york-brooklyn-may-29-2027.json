@@ -1,0 +1,105 @@
+{
+ "event": {
+  "bid_all_in": [
+   0
+  ],
+  "bidders": [
+   0
+  ],
+  "fair": [
+   null
+  ],
+  "high": [
+   1548
+  ],
+  "last_sale": [
+   null
+  ],
+  "listings": [
+   8
+  ],
+  "tickets": [
+   21
+  ]
+ },
+ "stamps": [
+  "2026-12-20T10:29:15+00:00"
+ ],
+ "types": {
+  "General Admission": {
+   "all_in": [
+    125
+   ],
+   "ask": [
+    121
+   ],
+   "ask_qty": [
+    2
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 1,
+   "listings": [
+    6
+   ],
+   "qty": [
+    16
+   ],
+   "uqid": "d18b4a6c-19a3-402e-b303-7a32b8cd7aa5"
+  },
+  "Stage Access": {
+   "all_in": [
+    542
+   ],
+   "ask": [
+    525
+   ],
+   "ask_qty": [
+    4
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 1,
+   "listings": [
+    2
+   ],
+   "qty": [
+    5
+   ],
+   "uqid": "c15b4ec1-e080-40f0-9f78-b35a6d9a658d"
+  },
+  "VIP": {
+   "all_in": [
+    null
+   ],
+   "ask": [
+    null
+   ],
+   "ask_qty": [
+    null
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 1,
+   "listings": [
+    0
+   ],
+   "qty": [
+    0
+   ],
+   "uqid": "465a5e58-909d-451c-bcd4-00a7c6555e39"
+  }
+ }
+}
