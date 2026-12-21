@@ -1,103 +1,248 @@
 {
  "event": {
   "bid_all_in": [
-   0
+   0,
+   0,
+   0,
+   0,
+   0,
+   134
   ],
   "bidders": [
-   0
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
   ],
   "fair": [
+   null,
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "high": [
+   1548,
+   1548,
+   1548,
+   1548,
+   1548,
    1548
   ],
   "last_sale": [
-   null
+   null,
+   null,
+   125.0,
+   258.0,
+   258.0,
+   258.0
   ],
   "listings": [
-   8
+   8,
+   9,
+   12,
+   14,
+   17,
+   18
   ],
   "tickets": [
-   21
+   21,
+   23,
+   33,
+   36,
+   42,
+   44
   ]
  },
  "stamps": [
-  "2026-12-20T10:29:15+00:00"
+  "2026-12-20T10:29:15+00:00",
+  "2026-12-20T12:01:55+00:00",
+  "2026-12-20T17:14:21+00:00",
+  "2026-12-20T21:30:37+00:00",
+  "2026-12-21T01:09:28+00:00",
+  "2026-12-21T07:13:04+00:00"
  ],
  "types": {
   "General Admission": {
    "all_in": [
-    125
+    125,
+    125,
+    174,
+    160,
+    160,
+    159
    ],
    "ask": [
-    121
+    121,
+    121,
+    168,
+    155,
+    155,
+    154
    ],
    "ask_qty": [
+    2,
+    2,
+    2,
+    2,
+    2,
     2
    ],
    "bid": [
-    null
+    null,
+    null,
+    null,
+    null,
+    null,
+    140
    ],
    "bid_qty": [
-    null
+    null,
+    null,
+    null,
+    null,
+    null,
+    2
    ],
    "linked_count": 1,
    "listings": [
-    6
+    6,
+    7,
+    8,
+    10,
+    12,
+    13
    ],
    "qty": [
-    16
+    16,
+    18,
+    24,
+    27,
+    32,
+    34
    ],
    "uqid": "d18b4a6c-19a3-402e-b303-7a32b8cd7aa5"
   },
   "Stage Access": {
    "all_in": [
+    542,
+    542,
+    542,
+    542,
+    542,
     542
    ],
    "ask": [
+    525,
+    525,
+    525,
+    525,
+    525,
     525
    ],
    "ask_qty": [
+    4,
+    4,
+    4,
+    4,
+    4,
     4
    ],
    "bid": [
+    null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    2,
+    2,
+    2,
+    2,
+    2,
     2
    ],
    "qty": [
+    5,
+    5,
+    5,
+    5,
+    5,
     5
    ],
    "uqid": "c15b4ec1-e080-40f0-9f78-b35a6d9a658d"
   },
   "VIP": {
    "all_in": [
-    null
+    null,
+    null,
+    258,
+    400,
+    362,
+    362
    ],
    "ask": [
-    null
+    null,
+    null,
+    250,
+    387,
+    350,
+    350
    ],
    "ask_qty": [
-    null
+    null,
+    null,
+    1,
+    3,
+    1,
+    1
    ],
    "bid": [
+    null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
-    0
+    0,
+    0,
+    2,
+    2,
+    3,
+    3
    ],
    "qty": [
-    0
+    0,
+    0,
+    4,
+    4,
+    5,
+    5
    ],
    "uqid": "465a5e58-909d-451c-bcd4-00a7c6555e39"
   }

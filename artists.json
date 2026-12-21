@@ -706,6 +706,22 @@
   "slug": "chasewest",
   "spotify": "https://open.spotify.com/artist/4770WxUOyJMOJ1CHiZi2d6"
  },
+ "chinonegro": {
+  "bio": "Chinonegro is a DJ known for blending high-energy electronic sounds with underground club influences. His sets move fluidly between house, techno, and Latin-tinged rhythms, creating a groove that keeps dance floors locked in all night. With a sharp ear for crowd energy and deep cuts, Chinonegro delivers sets that feel both gritty and euphoric.",
+  "followers": null,
+  "genres": [
+   "tech house",
+   "house",
+   "Minimal house",
+   "Deep house"
+  ],
+  "img": "https://img.crowdvolt.com/22203b7f-7cd8-4f47-826d-9c667c84087b.png",
+  "instagram": null,
+  "monthly_listeners": null,
+  "name": "Chinonegro",
+  "slug": "chinonegro",
+  "spotify": null
+ },
  "chloe-caillet": {
   "bio": "Chlo\u00e9 Caillet is a New York\u2013born DJ and producer known for her vibrant, groove-driven house sets that blend disco, techno, and global influences. She broke out with releases on CircoLoco Records and has since become a fixture at major clubs and festivals worldwide. As the founder of SMIILE, she champions inclusivity and community while delivering high-energy, emotionally charged performances.",
   "followers": 7069,
@@ -1849,6 +1865,20 @@
   "slug": "innellea",
   "spotify": "https://open.spotify.com/artist/71rqI5HtraA3qXBwatyG6e"
  },
+ "invt": {
+  "bio": "INVT is a Miami duo of lifelong best friends, Luca Medici and Delbert Perez, who make sound-system music that fuses UK garage, breaks and club rhythms with dub weight, swung grooves and Latin-rooted percussion. After self-releasing a prolific run of tracks on Bandcamp during the pandemic, they caught the ears of heavyweights like Skream, Sammy Virji, Bradley Zero and DJ Python, and have since put out 200+ songs and toured globally. Equal parts producers and streetwear label, they're carving their own lane in global dance music while repping Miami talent every step of the way.",
+  "followers": 2808,
+  "genres": [
+   "house",
+   "garage"
+  ],
+  "img": "https://img.crowdvolt.com/7452d637-3819-493b-8764-6097d0b20cf2.jpg",
+  "instagram": "https://www.instagram.com/invt305",
+  "monthly_listeners": null,
+  "name": "INVT",
+  "slug": "invt",
+  "spotify": null
+ },
  "j-worra": {
   "bio": "J. Worra is an American DJ and producer known for her energetic house sound and commanding presence in the global dance music scene. Blending tech house grooves with bass-driven elements, she has released music on major labels and performed at top festivals and clubs worldwide.",
   "followers": 11781,
@@ -2878,6 +2908,20 @@
   "slug": "mathame",
   "spotify": "https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS"
  },
+ "matisa": {
+  "bio": "As a DJ, Matisa is celebrated for her instinctive track selection and ability to move effortlessly between house, electro, techno, and breakbeat. Whether she\u2019s playing an intimate club, Berghain, Space Miami, or The Lot Radio, her sets are driven by emotion, unexpected twists, and a deep understanding of the dance floor. In 2026, she launched The Naked Dance, her own label dedicated to forward-thinking underground music and creative freedom.",
+  "followers": 1115,
+  "genres": [
+   "House",
+   "Techno"
+  ],
+  "img": "https://img.crowdvolt.com/assets/bb81a61e-0de5-418a-8464-a8537c5c46fa/resident_advisor-43886-44c5d195.jpg",
+  "instagram": "https://www.instagram.com/matisa.dj",
+  "monthly_listeners": null,
+  "name": "Matisa",
+  "slug": "matisa",
+  "spotify": null
+ },
  "mau-p": {
   "bio": "Mau P is a Dutch DJ and producer who has rapidly risen as one of the most exciting forces in modern tech house. Known for groove-driven productions and high-impact club records, Mau P has captured global attention through chart-topping releases and electrifying performances across the world\u2019s biggest dance floors.",
   "followers": 241062,
@@ -3166,6 +3210,17 @@
   "monthly_listeners": null,
   "name": "Nic Fanciulli",
   "slug": "nic-fanciulli",
+  "spotify": null
+ },
+ "nick-curly": {
+  "bio": "Hailing from Mannheim, Germany, Nick Curly emerged in the mid-2000s as one of the key architects of the city\u2019s influential house scene. Through 8Bit Records, which he co-founded with Gorge, and C\u00e9cille Records, founded alongside Marc Scholl, he helped launch and support artists including Butch, Toman, Josh Butler, and Robert Dietz while establishing two of underground house music\u2019s most respected labels. His releases on Cocoon, Defected, Truesoul, and Knee Deep In Sound have made him a favorite among DJs worldwide. \n\nAs a DJ, Nick Curly is celebrated for his deep, rolling grooves and impeccable track selection. Rather than relying on huge drops, his sets build patiently through minimal house, deep tech, and classic house influences. He\u2019s performed at iconic venues and festivals including Space Ibiza, Time Warp, Fabric, Sonus Festival, Awakenings, and Watergate, earning a reputation as one of underground house music\u2019s most consistent selectors. ",
+  "followers": 14351,
+  "genres": [],
+  "img": "https://img.crowdvolt.com/assets/a07679d3-27a7-470d-a27f-e4f861069a35/resident_advisor-2415-44c5d195.jpg",
+  "instagram": "https://www.instagram.com/nick.curly",
+  "monthly_listeners": null,
+  "name": "Nick Curly",
+  "slug": "nick-curly",
   "spotify": null
  },
  "nicole-moudaber": {

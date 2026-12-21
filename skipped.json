@@ -174,6 +174,11 @@
   "city": "New York",
   "state": "New"
  },
+ "afrojack-at-e11even-e11even-florida-miami-january-1-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "afrojack-presents-control-radius-fri-oct-9-chicago": {
   "checked_at": "2026-09-09T03:07:33+00:00",
   "city": "Chicago",
@@ -1004,6 +1009,11 @@
   "city": "Miami",
   "state": "FL"
  },
+ "calvin-harris-honda-center-may-20-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "Anaheim",
+  "state": "CA"
+ },
  "calvin-harris-north-america-tour-april-30-2027-chicago": {
   "checked_at": "2026-10-27T04:50:55+00:00",
   "city": "Chicago",
@@ -1199,6 +1209,11 @@
   "city": "Miami",
   "state": "FL"
  },
+ "charly-jordan-the-spotlight-california-los-angeles-january-17-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "Los Angeles",
+  "state": "CA"
+ },
  "chasewest-b2b-discip-ragie-ban-dan-molinari-stixx-satellite-zeyzey-thu-oct-15-miami": {
   "checked_at": "2026-09-09T03:07:33+00:00",
   "city": "Miami",
@@ -1386,6 +1401,11 @@
  },
  "com-truise-zeyzey-fri-nov-6-miami": {
   "checked_at": "2026-11-04T04:43:50+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
+ "conducta-floyd-florida-miami-february-6-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
   "city": "Miami",
   "state": "FL"
  },
@@ -1729,6 +1749,11 @@
   "city": "Miami",
   "state": "FL"
  },
+ "dixon-casa-neos-florida-miami-december-30-2026": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "dixon-maceo-plex-mano-le-tough-ace-mission-studios-california-los-angeles-january-2-2027": {
   "checked_at": "2026-11-26T04:43:32+00:00",
   "city": " Los Angeles",
@@ -1946,6 +1971,11 @@
  },
  "eastenderz-club-space-florida-miami-february-6-2027": {
   "checked_at": "2026-12-12T20:03:54+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
+ "easttown-floyd-florida-miami-january-15-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
   "city": "Miami",
   "state": "FL"
  },
@@ -2339,8 +2369,23 @@
   "city": "San Diego",
   "state": "CA"
  },
+ "fngrs-crssd-x-proper-nye-present-eli-brown-at-eve-san-diego-eve-january-1-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "San Diego",
+  "state": "CA"
+ },
  "fngrs-crssd-x-proper-nye-present-max-dean-luke-dean-george-smeddles-at-spin-nightclub-spin-nightclub-california-san-diego-january-1-2027": {
   "checked_at": "2026-12-20T10:23:47+00:00",
+  "city": "San Diego",
+  "state": "CA"
+ },
+ "fngrs-crssd-x-proper-nye-present-mha-iri-godtripper-at-the-brass-rail-the-rail-january-1-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "San Diego",
+  "state": "CA"
+ },
+ "fngrs-crssd-x-proper-nye-present-odd-mob-will-clarke-at-encore-event-center-encore-event-center-january-1-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
   "city": "San Diego",
   "state": "CA"
  },
@@ -2349,8 +2394,43 @@
   "city": "San Diego",
   "state": "CA"
  },
+ "fngrs-crssd-x-proper-nye-present-this-never-happened-feat-massane-qrion-paris-at-music-box-music-box-california-san-diego-january-1-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "San Diego",
+  "state": "CA"
+ },
+ "fngrs-crssd-x-proper-nye-present-tiga-sapian-at-eq-eq-california-san-diego-january-1-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "San Diego",
+  "state": "CA"
+ },
  "fngrs-crssd-x-proper-nyenyd-present-ben-sterling-murda-beatz-tommy-phillips-at-spin-nightclub-spin-nightclub-california-san-diego-january-2-2027": {
   "checked_at": "2026-12-20T10:23:47+00:00",
+  "city": "San Diego",
+  "state": "CA"
+ },
+ "fngrs-crssd-x-proper-nyenyd-present-cassian-at-eq-eq-california-san-diego-january-2-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "San Diego",
+  "state": "CA"
+ },
+ "fngrs-crssd-x-proper-nyenyd-present-dj-mandy-at-music-box-music-box-california-san-diego-january-2-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "San Diego",
+  "state": "CA"
+ },
+ "fngrs-crssd-x-proper-nyenyd-present-dombresky-at-the-brass-rail-the-rail-california-san-diego-january-2-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "San Diego",
+  "state": "CA"
+ },
+ "fngrs-crssd-x-proper-nyenyd-present-invt-at-3oz-dive-club-3oz-dive-club-california-san-diego-january-2-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "San Diego",
+  "state": "CA"
+ },
+ "fngrs-crssd-x-proper-nyenyd-present-sara-landry-at-encore-event-center-encore-event-center-california-san-diego-january-2-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
   "city": "San Diego",
   "state": "CA"
  },
@@ -3139,6 +3219,11 @@
   "city": "Miami",
   "state": "FL"
  },
+ "invt-jolene-sound-room-florida-miami-january-9-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "isabella-smoke-mirrors-illinois-chicago-november-21-2026": {
   "checked_at": "2026-10-27T04:50:55+00:00",
   "city": "Chicago",
@@ -3309,6 +3394,11 @@
   "city": "San Francisco",
   "state": "CA"
  },
+ "jigitz-oskar-med-k-san-francisco-april-4-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
  "jimi-jules-jolene-sound-room-florida-miami-december-20-2026": {
   "checked_at": "2026-11-20T04:43:37+00:00",
   "city": "Miami",
@@ -3454,6 +3544,11 @@
   "city": "Chicago",
   "state": "IL"
  },
+ "joyhauser-the-midway-california-san-francisco-january-17-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
  "jt-portola-week-rickshaw-stop-sun-sep-27-san-francisco": {
   "checked_at": "2026-09-10T04:46:39+00:00",
   "city": "San Francisco",
@@ -3573,6 +3668,11 @@
   "checked_at": "2026-09-09T03:10:18+00:00",
   "city": "Inglewood",
   "state": "California"
+ },
+ "klaudie-alezsandro-jolene-sound-room-florida-miami-december-26-2026": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "Miami",
+  "state": "FL"
  },
  "klingande-presented-by-palm-tree-club-sat-nov-21-miami": {
   "checked_at": "2026-09-29T04:50:01+00:00",
@@ -3723,6 +3823,11 @@
   "checked_at": "2026-11-11T04:43:47+00:00",
   "city": "San Francisco",
   "state": "CA"
+ },
+ "lavacity-floyd-florida-miami-january-1-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "Miami",
+  "state": "FL"
  },
  "layton-giordani-extended-4-hour-set-reframe-studios-indoors-california-los-angeles-january-23-2027": {
   "checked_at": "2026-10-06T04:50:53+00:00",
@@ -4204,6 +4309,11 @@
   "city": "Denver",
   "state": "CO"
  },
+ "matroda-the-midway-california-san-francisco-january-16-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
  "matt-sassari-sound-nightclub-california-los-angeles-january-15-2027": {
   "checked_at": "2026-12-16T00:43:24+00:00",
   "city": "Los Angeles",
@@ -4453,6 +4563,11 @@
   "checked_at": "2026-11-12T04:43:46+00:00",
   "city": " San Francisco",
   "state": "CA"
+ },
+ "mood-child-manda-moor-sirus-hood-floyd-florida-miami-january-10-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "Miami",
+  "state": "FL"
  },
  "moojo-sound-nightclub-california-los-angeles-january-2-2027": {
   "checked_at": "2026-11-20T04:43:37+00:00",
@@ -4814,6 +4929,11 @@
   "city": "Los Angeles",
   "state": "CA"
  },
+ "nora-en-pure-the-midway-california-san-francisco-january-3-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
  "notion-the-ground-florida-miami-november-14-2026": {
   "checked_at": "2026-10-14T04:49:40+00:00",
   "city": "Miami",
@@ -4843,6 +4963,11 @@
   "checked_at": "2026-11-05T04:43:17+00:00",
   "city": "Miami",
   "state": "FL"
+ },
+ "nye-le-youth-hotel-via-california-san-francisco-december-31-2026": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "San Francisco",
+  "state": "CA"
  },
  "nye-lisas-kickback-floyd-florida-miami-december-31-2026": {
   "checked_at": "2026-12-10T20:10:25+00:00",
@@ -5479,6 +5604,11 @@
   "city": "Los Angeles",
   "state": "CA"
  },
+ "refresh-with-madeon-dj-set-the-midway-california-san-francisco-january-1-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
  "renaissance-zamna-tulum-thu-dec-31-mexico": {
   "checked_at": "2026-11-09T04:43:30+00:00",
   "city": "Tulum",
@@ -6074,6 +6204,11 @@
   "city": "Miami",
   "state": "FL"
  },
+ "sim0ne-the-ground-florida-miami-january-15-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "simon-says-eli-escobar-the-spotlight-california-los-angeles-december-13-2026": {
   "checked_at": "2026-11-30T04:44:11+00:00",
   "city": "Los Angeles",
@@ -6589,6 +6724,16 @@
   "city": "",
   "state": ""
  },
+ "the-avina-brothers-serum-illinois-chicago-january-8-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "Chicago",
+  "state": "IL"
+ },
+ "the-egyptian-lover-zebulon-december-31-2026": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "Los Angeles",
+  "state": "CA"
+ },
  "the-floozies-zeyzey-zaku-stage-thu-nov-5-miami": {
   "checked_at": "2026-11-04T04:43:50+00:00",
   "city": "Miami",
@@ -6661,6 +6806,11 @@
  },
  "thursday-october-8-jolene-sound-room-florida-miami-october-9-2026": {
   "checked_at": "2026-10-07T04:51:58+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
+ "tiesto-liv-nightclub-miami-florida-miami-beach-december-29-2026": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
   "city": "Miami",
   "state": "FL"
  },
@@ -7078,6 +7228,11 @@
   "checked_at": "2026-11-17T04:43:38+00:00",
   "city": "Los Angeles",
   "state": "CA"
+ },
+ "work-presents-nicole-moudaber-in-the-mood-raw-los-angeles-ca-january-29-2027": {
+  "checked_at": "2026-12-21T12:19:05+00:00",
+  "city": "CA",
+  "state": ""
  },
  "worship-north-america-factory-town-florida-miami-october-9-2026": {
   "checked_at": "2026-09-09T03:10:18+00:00",
