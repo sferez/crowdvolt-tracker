@@ -32,9 +32,15 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -100,6 +106,9 @@
    null,
    null,
    null,
+   null,
+   null,
+   null,
    null
   ],
   "high": [
@@ -134,9 +143,15 @@
    60,
    60,
    60,
+   60,
+   60,
+   60,
    60
   ],
   "last_sale": [
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -202,6 +217,9 @@
    1,
    1,
    1,
+   1,
+   1,
+   1,
    1
   ],
   "tickets": [
@@ -217,6 +235,9 @@
    0,
    0,
    0,
+   1,
+   1,
+   1,
    1,
    1,
    1,
@@ -271,11 +292,17 @@
   "2026-12-20T17:13:28+00:00",
   "2026-12-20T21:29:46+00:00",
   "2026-12-21T01:08:40+00:00",
-  "2026-12-21T07:12:19+00:00"
+  "2026-12-21T07:12:19+00:00",
+  "2026-12-21T17:53:08+00:00",
+  "2026-12-22T00:26:42+00:00",
+  "2026-12-22T07:32:10+00:00"
  ],
  "types": {
   "GA (Before 11PM)": {
    "all_in": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -341,9 +368,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -409,9 +442,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -478,9 +517,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -549,6 +594,9 @@
     60,
     60,
     60,
+    60,
+    60,
+    60,
     60
    ],
    "ask": [
@@ -564,6 +612,9 @@
     null,
     null,
     null,
+    58,
+    58,
+    58,
     58,
     58,
     58,
@@ -617,6 +668,9 @@
     1,
     1,
     1,
+    1,
+    1,
+    1,
     1
    ],
    "bid": [
@@ -651,9 +705,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -720,6 +780,9 @@
     1,
     1,
     1,
+    1,
+    1,
+    1,
     1
    ],
    "qty": [
@@ -754,12 +817,18 @@
     1,
     1,
     1,
+    1,
+    1,
+    1,
     1
    ],
    "uqid": "86e037da-9b8a-4fc0-bf44-2cf58420f293"
   },
   "General Admission": {
    "all_in": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -825,9 +894,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -893,9 +968,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -962,9 +1043,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -1033,9 +1120,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -1101,6 +1194,9 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
@@ -1135,9 +1231,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -1204,9 +1306,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -1275,9 +1383,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -1343,6 +1457,9 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
@@ -1377,9 +1494,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -1446,9 +1569,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,

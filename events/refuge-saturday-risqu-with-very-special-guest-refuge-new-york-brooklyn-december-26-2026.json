@@ -1,102 +1,189 @@
 {
  "event": {
   "bid_all_in": [
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
-   0
+   0,
+   2,
+   2,
+   2
   ],
   "fair": [
+   null,
+   null,
+   null,
    null
   ],
   "high": [
+   83,
+   83,
+   83,
    83
   ],
   "last_sale": [
+   null,
+   null,
+   null,
    null
   ],
   "listings": [
-   2
+   2,
+   2,
+   4,
+   4
   ],
   "tickets": [
-   3
+   3,
+   3,
+   5,
+   5
   ]
  },
  "stamps": [
-  "2026-12-21T12:25:03+00:00"
+  "2026-12-21T12:25:03+00:00",
+  "2026-12-21T17:53:36+00:00",
+  "2026-12-22T00:27:10+00:00",
+  "2026-12-22T07:32:36+00:00"
  ],
  "types": {
   "GA (After 4AM)": {
    "all_in": [
+    83,
+    83,
+    83,
     83
    ],
    "ask": [
+    80,
+    80,
+    80,
     80
    ],
    "ask_qty": [
+    1,
+    1,
+    1,
     1
    ],
    "bid": [
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    1,
+    1,
+    1,
     1
    ],
    "qty": [
+    1,
+    1,
+    1,
     1
    ],
    "uqid": "8ddf59d2-9113-4d18-b797-0a15f9bebad6"
   },
   "GA (Before 12AM)": {
    "all_in": [
-    null
+    null,
+    null,
+    62,
+    62
    ],
    "ask": [
-    null
+    null,
+    null,
+    60,
+    60
    ],
    "ask_qty": [
-    null
+    null,
+    null,
+    1,
+    1
    ],
    "bid": [
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
-    0
+    0,
+    0,
+    2,
+    2
    ],
    "qty": [
-    0
+    0,
+    0,
+    2,
+    2
    ],
    "uqid": "6ec8e9bb-2870-4a0a-8e0d-80e0901882da"
   },
   "GA (Entry Anytime)": {
    "all_in": [
+    66,
+    66,
+    66,
     66
    ],
    "ask": [
+    63,
+    63,
+    63,
     63
    ],
    "ask_qty": [
+    2,
+    2,
+    2,
     2
    ],
    "bid": [
-    null
+    null,
+    1,
+    1,
+    1
    ],
    "bid_qty": [
-    null
+    null,
+    1,
+    1,
+    2
    ],
    "linked_count": 1,
    "listings": [
+    1,
+    1,
+    1,
     1
    ],
    "qty": [
+    2,
+    2,
+    2,
     2
    ],
    "uqid": "0b7aab2d-c4ba-44d1-adde-70f70438b28f"

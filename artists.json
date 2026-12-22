@@ -344,6 +344,17 @@
   "slug": "azzecca",
   "spotify": "https://open.spotify.com/artist/2k5DY2QDU3kBi5DX7OQlWj"
  },
+ "bad-boombox": {
+  "bio": "Bad Boombox is a DJ and producer known for his high-energy performances and genre-blending approach to electronic music. He has built a strong following through viral sets and releases that combine underground club sounds with playful, nostalgic elements. With a bold style and crowd-focused energy, he continues to stand out in the global dance scene.",
+  "followers": 13788,
+  "genres": [],
+  "img": "https://img.crowdvolt.com/assets/ff8b1381-4f17-47f4-8dda-524f18157456/resident_advisor-99930-44c5d195.jpg",
+  "instagram": "https://www.instagram.com/badboombox",
+  "monthly_listeners": null,
+  "name": "Bad Boombox",
+  "slug": "bad-boombox",
+  "spotify": null
+ },
  "bakermat": {
   "bio": "Since breaking through with \u201cOne Day (Vandaag)\u201d in 2012, Bakermat has carved out a unique space in electronic music by combining house with influences from soul, funk, jazz, gospel, and pop. His music is instantly recognizable for its warm melodies, live saxophone, and optimistic energy\u2014qualities that have earned him hundreds of millions of streams and a global fanbase. \n\nOver the years, Bakermat has evolved from a tropical house pioneer into one of dance music\u2019s most consistent live performers, headlining festivals including Tomorrowland, Ultra Europe, and Creamfields while launching his own label, Big Top Amsterdam. Whether playing a rooftop party or a festival main stage, his sets are built around infectious grooves, feel-good moments, and live instrumental flourishes that keep crowds smiling from start to finish.",
   "followers": null,
@@ -2778,6 +2789,21 @@
   "slug": "madeon",
   "spotify": "https://open.spotify.com/artist/4pb4rqWSoGUgxm63xmJ8xc"
  },
+ "malcolm-zeller": {
+  "bio": "Malcolm Zeller is a young New York City-based DJ and producer who has quickly risen through the city's underground house scene, earning support from Vintage Culture, Jamie Jones, Wade, and Mau P. He's released on Foss's South Of Saturn and Ilario Alicante's Sound D'Elite, and has played H\u00ef Ibiza, Club Space, and Knockdown Center alongside Claptone, as well as Calussa's NUSONIDO parties at Refuge. Known for his energetic stage presence and tasteful selections, he delivers groovy, high-energy sets that balance driving tech house with deeper underground cuts.",
+  "followers": null,
+  "genres": [
+   "tech house",
+   "house",
+   "electro"
+  ],
+  "img": "https://img.crowdvolt.com/96b8d16a-c435-4a3b-99b5-d708e35fe18b.jpg",
+  "instagram": "https://www.instagram.com/malcolmzeller/",
+  "monthly_listeners": null,
+  "name": "Malcolm Zeller",
+  "slug": "malcolm-zeller",
+  "spotify": "https://open.spotify.com/artist/5LlefWbu524mwqs5ZmFuvm"
+ },
  "malugi": {
   "bio": "Malugi is a Berlin-based DJ and producer from Cologne, known as \"The Happiest Man in Dance Music,\" who has carved out a niche in fast-paced, UK-influenced house with an unapologetic pop sensibility and infectious dancefloor energy. Named BBC Radio 1 Future Star 2025, he has brought his signature sound to stages including Panorama Bar, Amnesia Ibiza, Warehouse Project, and Awakenings, while two viral Boiler Room sets in 2024 catapulted him to global recognition. He also co-runs the Club Heart Broken label with close collaborator Marlon Hoffstadt, adding colour and joy to Berlin's often austere club scene through his boundary-pushing approach to dance music.",
   "followers": 16183,
@@ -3341,6 +3367,20 @@
   "monthly_listeners": null,
   "name": "Olive F",
   "slug": "olive-f",
+  "spotify": null
+ },
+ "ollie-lishman": {
+  "bio": "Melbourne-born and Berlin-based, Ollie Lishman is one of the most exciting names to emerge from Australia's underground scene in recent years. Drawing from the raw energy of 90s techno, hard house, and trance, his sound is all forward momentum, blending groove, intensity, and euphoria into something distinctly his own. With collaborations alongside Bad Boombox and DJ BORING, sets at Intercell and festivals across Europe, and support from the likes of Trym and Narciss, Lishman is quickly becoming a fixture on the global circuit.",
+  "followers": null,
+  "genres": [
+   "eurodance",
+   "techno"
+  ],
+  "img": "https://img.crowdvolt.com/12a75529-2201-42b3-a183-808d728bcf82.jpg",
+  "instagram": null,
+  "monthly_listeners": null,
+  "name": "Ollie Lishman",
+  "slug": "ollie-lishman",
   "spotify": null
  },
  "omar-d413f": {
