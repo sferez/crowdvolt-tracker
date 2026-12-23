@@ -254,6 +254,21 @@
   "city": "Los Angeles",
   "state": "CA"
  },
+ "all-i-need-events-with-dor-danino-madarae-california-san-francisco-january-15-2027": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
+ "all-i-need-events-with-hotlap-madarae-california-san-francisco-january-16-2027": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
+ "all-i-need-events-with-yuve-madarae-california-san-francisco-january-8-2027": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
  "alleycvt-hollywood-palladium-california-hollywood-january-22-2027": {
   "checked_at": "2026-12-10T20:10:25+00:00",
   "city": "Hollywood",
@@ -262,6 +277,11 @@
  "alleycvt-hollywood-palladium-california-hollywood-january-23-2027": {
   "checked_at": "2026-12-10T20:10:25+00:00",
   "city": "Hollywood",
+  "state": "CA"
+ },
+ "alleycvt-sippy-machaki-the-warfield-california-san-francisco-january-21-2027": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "San Francisco",
   "state": "CA"
  },
  "altego-presented-by-palm-tree-club-sat-oct-24-miami": {
@@ -944,6 +964,11 @@
   "city": "San Diego",
   "state": "California"
  },
+ "breakbot-irfane-never-dull-studio-1425-nye-the-foundry-california-san-francisco-december-31-2026": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
  "breakbot-irfane-origin-california-los-angeles-january-1-2027": {
   "checked_at": "2026-11-13T04:43:28+00:00",
   "city": "Los Angeles",
@@ -1559,6 +1584,11 @@
   "city": "Chicago",
   "state": " IL"
  },
+ "darco-serum-illinois-chicago-january-16-2027": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "Chicago",
+  "state": "IL"
+ },
  "darude-hype-tour-la-otra-wynwood-florida-miami-november-20-2026": {
   "checked_at": "2026-11-21T04:43:23+00:00",
   "city": "Miami",
@@ -1648,6 +1678,11 @@
   "checked_at": "2026-10-23T04:49:54+00:00",
   "city": "San Francisco",
   "state": "CA"
+ },
+ "decadence-1230-back-up-plan-main-edp-colorado-convention-center-colorado-denver-december-30-2026": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "Denver",
+  "state": "CO"
  },
  "deep-dish-liv-nightclub-sat-nov-28-miami": {
   "checked_at": "2026-10-28T04:43:35+00:00",
@@ -1828,6 +1863,11 @@
   "checked_at": "2026-11-04T04:43:50+00:00",
   "city": "Miami",
   "state": "FL"
+ },
+ "dj-rush-smoke-mirrors-illinois-chicago-january-16-2027": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "Chicago",
+  "state": "IL"
  },
  "dj-swisha-jolene-sound-room-florida-miami-january-30-2027": {
   "checked_at": "2026-12-01T04:49:17+00:00",
@@ -2298,6 +2338,11 @@
   "checked_at": "2026-10-21T04:49:46+00:00",
   "city": "Los Angeles",
   "state": "California"
+ },
+ "first-offense-delinquent-new-years-the-purge-yultron-gothparade-set-angel-cannon-koga-chilman-gun-club-six-california-san-francisco-january-1-2027": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": " San Francisco",
+  "state": "CA"
  },
  "fish56octagon-in-la-avalon-hollywood-california-los-angeles-december-19-2026": {
   "checked_at": "2026-11-20T04:43:37+00:00",
@@ -3029,6 +3074,11 @@
   "city": "Inglewood",
   "state": "California"
  },
+ "horsegiirl-nye-the-castro-theatre-california-san-francisco-december-31-2026": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
  "horsegiirl-portola-week-the-midway-sun-sep-27-san-francisco": {
   "checked_at": "2026-09-09T03:10:18+00:00",
   "city": "San Francisco",
@@ -3453,6 +3503,11 @@
   "checked_at": "2026-11-20T04:43:37+00:00",
   "city": "Miami",
   "state": "FL"
+ },
+ "jimi-jules-me-live-kokay-kookay-tulum-january-5-2027": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "Tulum",
+  "state": "MX"
  },
  "jimi-jules-open-to-close-gin-ling-way-california-los-angeles-september-27-2026": {
   "checked_at": "2026-09-09T03:10:18+00:00",
@@ -4244,6 +4299,11 @@
   "city": "San Francisco",
   "state": "CA"
  },
+ "malaa-at-the-foundry-the-foundry-sf-january-17-2027": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
  "malaa-serum-prysm-sat-sep-12-chicago": {
   "checked_at": "2026-09-09T03:10:18+00:00",
   "city": "Chicago",
@@ -4282,6 +4342,11 @@
  "marco-strous-academy-nighclub-fri-oct-23-los-angeles": {
   "checked_at": "2026-09-23T04:48:03+00:00",
   "city": "Los Angeles",
+  "state": "CA"
+ },
+ "marco-strous-audio-january-2-2027": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "San Francisco",
   "state": "CA"
  },
  "marco-strous-rooleh-slamm-cole-terrazas-serum-illinois-chicago-december-31-2026": {
@@ -4794,6 +4859,11 @@
   "city": "CA",
   "state": "CA"
  },
+ "new-years-day-sunrise-street-festival-garth-donald-glaude-kwashi-frank-nitty-meikee-magnetic-velvet-pist0l-jamie-swing-chuy-glasses-womp-life-elevener-tone-abstract-john-andrew-frankie-jr-buzzworks-january-1-2027": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
  "new-years-eve-2027-ft-bushbaby-spybar-illinois-chicago-december-31-2026": {
   "checked_at": "2026-11-13T04:43:28+00:00",
   "city": "Chicago",
@@ -4959,6 +5029,11 @@
   "city": "Miami",
   "state": "FL"
  },
+ "nisa-snaketits-asymmetry-monarch-california-san-francisco-january-8-2027": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "San Francisco",
+  "state": "CA"
+ },
  "nocapz-madarae-sat-nov-14-san-francisco": {
   "checked_at": "2026-10-09T04:53:40+00:00",
   "city": "San Francisco",
@@ -5058,6 +5133,11 @@
   "checked_at": "2026-11-05T04:43:17+00:00",
   "city": "Miami",
   "state": "FL"
+ },
+ "nylon-nights-disco-lines-reframe-studios-indoors-california-los-angeles-february-13-2027": {
+  "checked_at": "2026-12-23T11:48:44+00:00",
+  "city": "Los Angeles",
+  "state": "CA"
  },
  "obskr-presents-the-system-floyd-basel-2026-floyd-florida-miami-december-5-2026": {
   "checked_at": "2026-11-04T04:43:50+00:00",
