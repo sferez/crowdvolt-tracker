@@ -1,102 +1,218 @@
 {
  "event": {
   "bid_all_in": [
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "fair": [
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "high": [
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "last_sale": [
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "listings": [
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "tickets": [
+   0,
+   0,
+   0,
+   0,
    0
   ]
  },
  "stamps": [
-  "2026-12-23T11:54:26+00:00"
+  "2026-12-23T11:54:26+00:00",
+  "2026-12-23T16:32:06+00:00",
+  "2026-12-23T21:56:45+00:00",
+  "2026-12-24T02:26:52+00:00",
+  "2026-12-24T10:08:52+00:00"
  ],
  "types": {
   "Express Entry VIP": {
    "all_in": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "uqid": "dc59a83e-1763-4239-b3e7-d55dd471744e"
   },
   "GA - Open Bar (7PM \u00b7 11PM)": {
    "all_in": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "uqid": "8c428836-bb85-42aa-8f2a-7ac524cf64c1"
   },
   "General Admission": {
    "all_in": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "uqid": "1064fbc8-6dce-4bc1-9672-5a305b884046"
