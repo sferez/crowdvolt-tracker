@@ -1,103 +1,219 @@
 {
  "event": {
   "bid_all_in": [
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "fair": [
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "high": [
-   0
+   0,
+   0,
+   0,
+   57,
+   57
   ],
   "last_sale": [
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "listings": [
-   0
+   0,
+   0,
+   0,
+   2,
+   2
   ],
   "tickets": [
-   0
+   0,
+   0,
+   0,
+   6,
+   6
   ]
  },
  "stamps": [
-  "2026-12-24T12:01:10+00:00"
+  "2026-12-24T12:01:10+00:00",
+  "2026-12-24T17:15:58+00:00",
+  "2026-12-24T22:47:39+00:00",
+  "2026-12-25T03:03:10+00:00",
+  "2026-12-25T10:17:00+00:00"
  ],
  "types": {
   "GA (After 4AM)": {
    "all_in": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "uqid": "f3ea10e9-0670-4345-b13b-4be9edf0aae1"
   },
   "GA (Before 12AM)": {
    "all_in": [
-    null
+    null,
+    null,
+    null,
+    42,
+    42
    ],
    "ask": [
-    null
+    null,
+    null,
+    null,
+    40,
+    40
    ],
    "ask_qty": [
-    null
+    null,
+    null,
+    null,
+    3,
+    3
    ],
    "bid": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
-    0
+    0,
+    0,
+    0,
+    1,
+    1
    ],
    "qty": [
-    0
+    0,
+    0,
+    0,
+    3,
+    3
    ],
    "uqid": "4be99baf-01ec-465e-b99f-4c8aa418fc7c"
   },
   "GA (Before 4AM)": {
    "all_in": [
-    null
+    null,
+    null,
+    null,
+    57,
+    57
    ],
    "ask": [
-    null
+    null,
+    null,
+    null,
+    55,
+    55
    ],
    "ask_qty": [
-    null
+    null,
+    null,
+    null,
+    3,
+    3
    ],
    "bid": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 1,
    "listings": [
-    0
+    0,
+    0,
+    0,
+    1,
+    1
    ],
    "qty": [
-    0
+    0,
+    0,
+    0,
+    3,
+    3
    ],
    "uqid": "59f7f8b5-9664-4129-a243-8d1ddc317b9d"
   }
