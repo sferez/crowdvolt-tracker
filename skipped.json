@@ -834,6 +834,11 @@
   "city": "Chicago",
   "state": "IL"
  },
+ "blade-rave-1720-california-los-angeles-january-2-2027": {
+  "checked_at": "2026-12-26T11:15:17+00:00",
+  "city": "Los Angeles",
+  "state": "CA"
+ },
  "blawan-southstar-1015-folsom-fri-nov-27-san-francisco": {
   "checked_at": "2026-11-04T04:43:50+00:00",
   "city": "San Francisco",
@@ -1076,6 +1081,11 @@
  },
  "caiiro-falyn-sable-miami-florida-miami-september-25-2026": {
   "checked_at": "2026-09-23T04:48:03+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
+ "call-to-action-jolene-sound-room-florida-miami-january-7-2027": {
+  "checked_at": "2026-12-26T11:15:17+00:00",
   "city": "Miami",
   "state": "FL"
  },
@@ -1873,6 +1883,11 @@
   "checked_at": "2026-10-28T04:43:35+00:00",
   "city": "Chicago",
   "state": "IL"
+ },
+ "dj-anime-the-vermont-hollywood-california-los-angeles-december-26-2026": {
+  "checked_at": "2026-12-26T11:15:17+00:00",
+  "city": "Los Angeles",
+  "state": "CA"
  },
  "dj-boring-atrip-serum-prysm-sat-sep-19-chicago": {
   "checked_at": "2026-09-09T03:10:18+00:00",
@@ -4029,6 +4044,11 @@
   "city": "Chicago",
   "state": "IL"
  },
+ "layz-kemistry-florida-florida-33312-january-15-2027": {
+  "checked_at": "2026-12-26T11:15:17+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "led-presents-baby-jane-at-eq-eq-san-diego-december-19-2026": {
   "checked_at": "2026-11-21T04:43:23+00:00",
   "city": "San Diego",
@@ -4118,6 +4138,11 @@
   "checked_at": "2026-11-20T04:43:37+00:00",
   "city": "Hollywood",
   "state": "CA"
+ },
+ "levi-liv-nightclub-miami-florida-miami-beach-january-9-2027": {
+  "checked_at": "2026-12-26T11:15:17+00:00",
+  "city": "Miami",
+  "state": "FL"
  },
  "levi-live-at-tao-chicago-il-tao-chicago-illinois-chicago-october-31-2026": {
   "checked_at": "2026-10-27T04:50:55+00:00",
@@ -4663,6 +4688,11 @@
   "checked_at": "2026-11-19T04:43:42+00:00",
   "city": "Chicago",
   "state": "IL"
+ },
+ "mike-nervous-negroni-bistro-sushi-bar-january-14-2027": {
+  "checked_at": "2026-12-26T11:15:17+00:00",
+  "city": "Miami",
+  "state": "FL"
  },
  "mild-minds-dj-set-1015-folsom-fri-sep-18-san-francisco": {
   "checked_at": "2026-09-10T04:46:39+00:00",
@@ -5234,6 +5264,11 @@
   "city": "Los Angeles",
   "state": "CA"
  },
+ "objects-dont-dance-floyd-florida-miami-january-9-2027": {
+  "checked_at": "2026-12-26T11:15:17+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "obskr-presents-the-system-floyd-basel-2026-floyd-florida-miami-december-5-2026": {
   "checked_at": "2026-11-04T04:43:50+00:00",
   "city": "Miami",
@@ -5271,6 +5306,11 @@
  },
  "odesza-factory-town-sat-nov-14-miami": {
   "checked_at": "2026-09-09T03:10:18+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
+ "og-nixin-sanzu-yunit-kemistry-florida-florida-33312-january-8-2027": {
+  "checked_at": "2026-12-26T11:15:17+00:00",
   "city": "Miami",
   "state": "FL"
  },
@@ -5984,6 +6024,11 @@
   "city": "Miami",
   "state": "FL"
  },
+ "ritmo-celestial-the-ground-florida-miami-january-9-2027": {
+  "checked_at": "2026-12-26T11:15:17+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
  "ritmo-celestial-the-ground-florida-miami-november-28-2026": {
   "checked_at": "2026-11-07T04:43:31+00:00",
   "city": "Miami",
@@ -6401,6 +6446,11 @@
  },
  "sg-lewis-zeyzey-wed-dec-2-miami": {
   "checked_at": "2026-11-04T04:43:50+00:00",
+  "city": "Miami",
+  "state": "FL"
+ },
+ "shaun-reeves-bort-jolene-sound-room-florida-miami-january-2-2027": {
+  "checked_at": "2026-12-26T11:15:17+00:00",
   "city": "Miami",
   "state": "FL"
  },
@@ -7214,6 +7264,11 @@
   "city": "Chicago",
   "state": "IL"
  },
+ "tokimonsta-avalon-hollywood-california-los-angeles-january-1-2027": {
+  "checked_at": "2026-12-26T11:15:17+00:00",
+  "city": "Los Angeles",
+  "state": "CA"
+ },
  "tom-and-collins-sound-nightclub-california-los-angeles-november-21-2026": {
   "checked_at": "2026-09-14T04:49:26+00:00",
   "city": "Los Angeles",
@@ -7261,6 +7316,11 @@
  },
  "trinity-presents-stan-christ-1720-california-los-angeles-january-8-2027": {
   "checked_at": "2026-12-22T12:04:02+00:00",
+  "city": "Los Angeles",
+  "state": "CA"
+ },
+ "trinity-presents-toxic-machinery-the-vermont-hollywood-california-los-angeles-january-9-2027": {
+  "checked_at": "2026-12-26T11:15:17+00:00",
   "city": "Los Angeles",
   "state": "CA"
  },

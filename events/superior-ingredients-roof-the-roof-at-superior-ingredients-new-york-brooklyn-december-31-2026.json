@@ -35,9 +35,17 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -109,6 +117,10 @@
    null,
    null,
    null,
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "high": [
@@ -146,9 +158,17 @@
    0,
    0,
    0,
-   0
+   0,
+   0,
+   0,
+   0,
+   135
   ],
   "last_sale": [
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -220,7 +240,11 @@
    0,
    0,
    0,
-   0
+   0,
+   0,
+   0,
+   0,
+   1
   ],
   "tickets": [
    0,
@@ -257,7 +281,11 @@
    0,
    0,
    0,
-   0
+   0,
+   0,
+   0,
+   0,
+   1
   ]
  },
  "stamps": [
@@ -295,11 +323,19 @@
   "2026-12-24T17:16:48+00:00",
   "2026-12-24T22:48:24+00:00",
   "2026-12-25T03:03:59+00:00",
-  "2026-12-25T10:17:50+00:00"
+  "2026-12-25T10:17:50+00:00",
+  "2026-12-25T17:42:10+00:00",
+  "2026-12-25T22:48:55+00:00",
+  "2026-12-26T02:58:39+00:00",
+  "2026-12-26T09:46:59+00:00"
  ],
  "types": {
   "Express Pass": {
    "all_in": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -371,9 +407,17 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -445,6 +489,10 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
@@ -482,10 +530,18 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
-   "linked_count": 2,
+   "linked_count": 3,
    "listings": [
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -523,6 +579,10 @@
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -597,9 +657,17 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -671,6 +739,10 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
@@ -708,9 +780,17 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -783,9 +863,17 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -860,9 +948,17 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -934,6 +1030,10 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
@@ -971,9 +1071,17 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -1046,9 +1154,17 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -1123,7 +1239,11 @@
     null,
     null,
     null,
-    null
+    null,
+    null,
+    null,
+    null,
+    135
    ],
    "ask": [
     null,
@@ -1160,7 +1280,11 @@
     null,
     null,
     null,
-    null
+    null,
+    null,
+    null,
+    null,
+    130
    ],
    "ask_qty": [
     null,
@@ -1197,9 +1321,17 @@
     null,
     null,
     null,
-    null
+    null,
+    null,
+    null,
+    null,
+    1
    ],
    "bid": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -1271,9 +1403,13 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
-   "linked_count": 8,
+   "linked_count": 10,
    "listings": [
     0,
     0,
@@ -1309,7 +1445,11 @@
     0,
     0,
     0,
-    0
+    0,
+    0,
+    0,
+    0,
+    1
    ],
    "qty": [
     0,
@@ -1346,7 +1486,11 @@
     0,
     0,
     0,
-    0
+    0,
+    0,
+    0,
+    0,
+    1
    ],
    "uqid": "618f056e-c3fd-4634-87a3-3ec514d434a1"
   }
