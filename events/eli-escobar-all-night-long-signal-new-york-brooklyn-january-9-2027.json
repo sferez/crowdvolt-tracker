@@ -45,9 +45,17 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -139,6 +147,10 @@
    null,
    null,
    null,
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "high": [
@@ -186,9 +198,17 @@
    0,
    0,
    0,
-   0
+   0,
+   0,
+   0,
+   0,
+   52
   ],
   "last_sale": [
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -280,7 +300,11 @@
    0,
    0,
    0,
-   0
+   0,
+   0,
+   0,
+   0,
+   1
   ],
   "tickets": [
    0,
@@ -327,7 +351,11 @@
    0,
    0,
    0,
-   0
+   0,
+   0,
+   0,
+   0,
+   2
   ]
  },
  "stamps": [
@@ -375,11 +403,19 @@
   "2026-12-25T17:38:17+00:00",
   "2026-12-25T22:44:59+00:00",
   "2026-12-26T02:54:24+00:00",
-  "2026-12-26T09:43:21+00:00"
+  "2026-12-26T09:43:21+00:00",
+  "2026-12-26T16:14:39+00:00",
+  "2026-12-26T20:46:43+00:00",
+  "2026-12-27T00:33:52+00:00",
+  "2026-12-27T07:01:41+00:00"
  ],
  "types": {
   "GA (Before 11PM)": {
    "all_in": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -471,9 +507,17 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -565,9 +609,17 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -660,9 +712,17 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -757,7 +817,11 @@
     null,
     null,
     null,
-    null
+    null,
+    null,
+    null,
+    null,
+    52
    ],
    "ask": [
     null,
@@ -804,7 +868,11 @@
     null,
     null,
     null,
-    null
+    null,
+    null,
+    null,
+    null,
+    50
    ],
    "ask_qty": [
     null,
@@ -851,9 +919,17 @@
     null,
     null,
     null,
-    null
+    null,
+    null,
+    null,
+    null,
+    2
    ],
    "bid": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -901,6 +977,10 @@
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -993,7 +1073,11 @@
     0,
     0,
     0,
-    0
+    0,
+    0,
+    0,
+    0,
+    1
    ],
    "qty": [
     0,
@@ -1040,7 +1124,11 @@
     0,
     0,
     0,
-    0
+    0,
+    0,
+    0,
+    0,
+    2
    ],
    "uqid": "940291bb-074e-43b6-962e-c6740f13aa85"
   }
