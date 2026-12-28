@@ -2334,6 +2334,20 @@
   "slug": "kimonos",
   "spotify": null
  },
+ "kiyoshi": {
+  "bio": "Kiyoshi is a New York-based DJ and longtime resident of Golden Record NYC, the Brooklyn party known for house and deep house. She's a fixture on the city's underground circuit, with sets at Refuge, Green Room and Le Bain and shared bills with DJ Seinfeld, Marcellus Pittman, Ash Lauryn and Mike Servito.",
+  "followers": 45,
+  "genres": [
+   "house",
+   "deep house"
+  ],
+  "img": "https://img.crowdvolt.com/0274535a-edb9-4b19-bd40-df68d07324fc.jpg",
+  "instagram": "https://www.instagram.com/kiyoshi_909/",
+  "monthly_listeners": null,
+  "name": "Kiyoshi",
+  "slug": "kiyoshi",
+  "spotify": null
+ },
  "klangkuenstler": {
   "bio": "Klangkuenstler is a Berlin-based DJ and producer known for his driving, high-impact take on modern techno. Blending hard-hitting percussion with rave-inspired melodies and industrial textures, his sound channels raw warehouse energy with precision and power. A mainstay on Europe\u2019s biggest stages and festivals, Klangkuenstler has built a global following through relentless sets, standout releases, and a signature style that pushes peak-time techno to its limits.",
   "followers": 28426,
@@ -3853,6 +3867,20 @@
   "monthly_listeners": null,
   "name": "Rony Seikaly",
   "slug": "rony-seikaly",
+  "spotify": null
+ },
+ "rooleh": {
+  "bio": "Rool\u00e9h is the Amsterdam house DJ and producer Ruud Koole, one of the Netherlands\u2019 fastest-rising names in groove-driven house. He started producing in early 2020 and has since released on Solid Grooves, Cecille and TSZR, with a sound that runs from smooth deep house and Latin-tinged grooves to high-energy peak-time rollers. He has played Mysteryland and toured internationally from Washington, DC to Melbourne. Expect a rolling, dancer-first set built for the floor.",
+  "followers": null,
+  "genres": [
+   "house",
+   "minimal"
+  ],
+  "img": "https://img.crowdvolt.com/e29ccea1-c096-44f5-bee1-cffa59a66de9.jpg",
+  "instagram": null,
+  "monthly_listeners": null,
+  "name": "Rooleh",
+  "slug": "rooleh",
   "spotify": null
  },
  "rossi": {
