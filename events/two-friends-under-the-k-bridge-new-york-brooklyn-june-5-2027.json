@@ -176,6 +176,9 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
@@ -354,9 +357,15 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "fair": [
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -710,6 +719,9 @@
    119,
    119,
    119,
+   119,
+   119,
+   119,
    119
   ],
   "last_sale": [
@@ -888,6 +900,9 @@
    80.0,
    80.0,
    80.0,
+   80.0,
+   80.0,
+   80.0,
    80.0
   ],
   "listings": [
@@ -897,6 +912,9 @@
    2,
    2,
    2,
+   3,
+   3,
+   3,
    3,
    3,
    3,
@@ -1244,6 +1262,9 @@
    14,
    14,
    14,
+   14,
+   14,
+   14,
    14
   ]
  },
@@ -1423,11 +1444,17 @@
   "2026-12-27T14:28:44+00:00",
   "2026-12-27T19:42:14+00:00",
   "2026-12-27T23:46:20+00:00",
-  "2026-12-28T06:03:53+00:00"
+  "2026-12-28T06:03:53+00:00",
+  "2026-12-28T16:22:11+00:00",
+  "2026-12-29T01:03:03+00:00",
+  "2026-12-29T08:10:48+00:00"
  ],
  "types": {
   "Friends with Benefits VIP": {
    "all_in": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -1781,9 +1808,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -2137,9 +2170,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -2494,9 +2533,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -2853,6 +2898,9 @@
     80,
     80,
     80,
+    80,
+    80,
+    80,
     80
    ],
    "ask": [
@@ -2968,6 +3016,9 @@
     82,
     82,
     82,
+    77,
+    77,
+    77,
     77,
     77,
     77,
@@ -3209,6 +3260,9 @@
     2,
     2,
     2,
+    2,
+    2,
+    2,
     2
    ],
    "bid": [
@@ -3345,6 +3399,9 @@
     65,
     65,
     65,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -3565,6 +3622,9 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 1,
@@ -3575,6 +3635,9 @@
     2,
     2,
     2,
+    3,
+    3,
+    3,
     3,
     3,
     3,
@@ -3922,12 +3985,18 @@
     14,
     14,
     14,
+    14,
+    14,
+    14,
     14
    ],
    "uqid": "b72ef6f3-5d42-4ec7-ac8d-24cf5e010165"
   },
   "In The Mix VIP": {
    "all_in": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -4281,9 +4350,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -4637,9 +4712,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -4994,9 +5075,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -5353,9 +5440,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -5709,6 +5802,9 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
@@ -5887,9 +5983,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -6244,9 +6346,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,

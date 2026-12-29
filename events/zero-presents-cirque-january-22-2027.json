@@ -1,227 +1,419 @@
 {
  "event": {
   "bid_all_in": [
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
+   0,
    0
   ],
   "fair": [
+   null,
+   null,
+   null,
    null
   ],
   "high": [
+   161,
+   161,
+   161,
    161
   ],
   "last_sale": [
+   null,
+   null,
+   null,
    null
   ],
   "listings": [
+   1,
+   1,
+   1,
    1
   ],
   "tickets": [
+   2,
+   2,
+   2,
    2
   ]
  },
  "stamps": [
-  "2026-12-28T13:46:12+00:00"
+  "2026-12-28T13:46:12+00:00",
+  "2026-12-28T16:22:40+00:00",
+  "2026-12-29T01:03:31+00:00",
+  "2026-12-29T08:11:14+00:00"
  ],
  "types": {
   "Friday (Anytime)": {
    "all_in": [
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 4,
    "listings": [
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0
    ],
    "uqid": "493cff57-63d4-46c1-af4d-0aab5bb14fb2"
   },
   "Friday (Before 9:30PM)": {
    "all_in": [
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 4,
    "listings": [
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0
    ],
    "uqid": "c36648e0-f97a-4845-86f9-57406dbf8c48"
   },
   "Friday VIP": {
    "all_in": [
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 7,
    "listings": [
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0
    ],
    "uqid": "2dc3cf0f-f9bd-4020-8705-5ad276beff2f"
   },
   "Saturday (Anytime)": {
    "all_in": [
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 4,
    "listings": [
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0
    ],
    "uqid": "e8569fdd-ae01-4fdb-a696-7a2540092a28"
   },
   "Saturday (Before 9:30PM)": {
    "all_in": [
+    161,
+    161,
+    161,
     161
    ],
    "ask": [
+    156,
+    156,
+    156,
     156
    ],
    "ask_qty": [
+    2,
+    2,
+    2,
     2
    ],
    "bid": [
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 4,
    "listings": [
+    1,
+    1,
+    1,
     1
    ],
    "qty": [
+    2,
+    2,
+    2,
     2
    ],
    "uqid": "7ba4ef8d-4e94-4f21-a711-05783489f6ec"
   },
   "Saturday VIP": {
    "all_in": [
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 6,
    "listings": [
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0
    ],
    "uqid": "d8a2c74c-a571-4300-96a1-7cd363a3ded8"
   },
   "Weekend GA": {
    "all_in": [
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 4,
    "listings": [
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0
    ],
    "uqid": "ba57d287-84cf-491b-9cfa-e9b62697f4a5"
   },
   "Weekend VIP": {
    "all_in": [
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null
    ],
    "linked_count": 7,
    "listings": [
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0
    ],
    "uqid": "bca04757-700f-44ee-859d-aac9724a2e47"

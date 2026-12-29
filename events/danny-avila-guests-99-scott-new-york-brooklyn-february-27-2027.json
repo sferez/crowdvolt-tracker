@@ -182,9 +182,15 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -550,6 +556,9 @@
    null,
    null,
    null,
+   null,
+   null,
+   null,
    null
   ],
   "high": [
@@ -682,6 +691,9 @@
    0,
    0,
    0,
+   42,
+   42,
+   42,
    42,
    42,
    42,
@@ -918,6 +930,9 @@
    35.0,
    35.0,
    35.0,
+   35.0,
+   35.0,
+   35.0,
    35.0
   ],
   "listings": [
@@ -1102,6 +1117,9 @@
    2,
    2,
    2,
+   2,
+   2,
+   2,
    2
   ],
   "tickets": [
@@ -1238,6 +1256,9 @@
    3,
    3,
    2,
+   4,
+   4,
+   4,
    4,
    4,
    4,
@@ -1471,11 +1492,17 @@
   "2026-12-27T14:24:27+00:00",
   "2026-12-27T19:37:15+00:00",
   "2026-12-27T23:41:44+00:00",
-  "2026-12-28T05:59:05+00:00"
+  "2026-12-28T05:59:05+00:00",
+  "2026-12-28T16:17:02+00:00",
+  "2026-12-29T00:58:04+00:00",
+  "2026-12-29T08:06:16+00:00"
  ],
  "types": {
   "Artist's Guest": {
    "all_in": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -1841,9 +1868,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -2209,9 +2242,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -2578,9 +2617,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -2949,6 +2994,9 @@
     26,
     26,
     26,
+    26,
+    26,
+    26,
     26
    ],
    "ask": [
@@ -3085,6 +3133,9 @@
     null,
     null,
     null,
+    25,
+    25,
+    25,
     25,
     25,
     25,
@@ -3317,6 +3368,9 @@
     2,
     2,
     2,
+    2,
+    2,
+    2,
     2
    ],
    "bid": [
@@ -3501,9 +3555,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -3870,6 +3930,9 @@
     1,
     1,
     1,
+    1,
+    1,
+    1,
     1
    ],
    "qty": [
@@ -4006,6 +4069,9 @@
     0,
     0,
     0,
+    2,
+    2,
+    2,
     2,
     2,
     2,
@@ -4241,6 +4307,9 @@
     42,
     42,
     42,
+    42,
+    42,
+    42,
     42
    ],
    "ask": [
@@ -4376,6 +4445,9 @@
     40,
     33,
     33,
+    40,
+    40,
+    40,
     40,
     40,
     40,
@@ -4609,6 +4681,9 @@
     2,
     2,
     2,
+    2,
+    2,
+    2,
     2
    ],
    "bid": [
@@ -4793,9 +4868,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -5162,6 +5243,9 @@
     1,
     1,
     1,
+    1,
+    1,
+    1,
     1
    ],
    "qty": [
@@ -5346,12 +5430,18 @@
     2,
     2,
     2,
+    2,
+    2,
+    2,
     2
    ],
    "uqid": "e4dffb43-4707-4459-be9e-2461eb388d9d"
   },
   "Prime VIP Table Reservation For 10-12 People [Details Below]": {
    "all_in": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -5717,9 +5807,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -6085,9 +6181,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -6454,9 +6556,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -6825,9 +6933,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -7193,6 +7307,9 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
@@ -7377,9 +7494,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -7746,9 +7869,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
