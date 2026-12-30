@@ -1,0 +1,130 @@
+{
+ "event": {
+  "bid_all_in": [
+   0
+  ],
+  "bidders": [
+   0
+  ],
+  "fair": [
+   null
+  ],
+  "high": [
+   93
+  ],
+  "last_sale": [
+   null
+  ],
+  "listings": [
+   5
+  ],
+  "tickets": [
+   8
+  ]
+ },
+ "stamps": [
+  "2026-12-30T12:20:52+00:00"
+ ],
+ "types": {
+  "GA (After 12:30AM)": {
+   "all_in": [
+    42
+   ],
+   "ask": [
+    40
+   ],
+   "ask_qty": [
+    2
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 2,
+   "listings": [
+    2
+   ],
+   "qty": [
+    4
+   ],
+   "uqid": "ea7cd412-0139-49cd-8306-c46e31872fd7"
+  },
+  "General Admission": {
+   "all_in": [
+    90
+   ],
+   "ask": [
+    87
+   ],
+   "ask_qty": [
+    1
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 2,
+   "listings": [
+    3
+   ],
+   "qty": [
+    4
+   ],
+   "uqid": "6c6f92a6-0e61-45d0-9f82-54da75e50fa7"
+  },
+  "Unveiled Concierge VIP": {
+   "all_in": [
+    null
+   ],
+   "ask": [
+    null
+   ],
+   "ask_qty": [
+    null
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 1,
+   "listings": [
+    0
+   ],
+   "qty": [
+    0
+   ],
+   "uqid": "199aec5b-456d-44c3-b153-63535d594a4e"
+  },
+  "VIP - Fast Pass": {
+   "all_in": [
+    null
+   ],
+   "ask": [
+    null
+   ],
+   "ask_qty": [
+    null
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 2,
+   "listings": [
+    0
+   ],
+   "qty": [
+    0
+   ],
+   "uqid": "09efc26f-0fd1-4817-9261-fba2ac7ad6fb"
+  }
+ }
+}

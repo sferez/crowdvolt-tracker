@@ -1,0 +1,80 @@
+{
+ "event": {
+  "bid_all_in": [
+   0
+  ],
+  "bidders": [
+   0
+  ],
+  "fair": [
+   null
+  ],
+  "high": [
+   186
+  ],
+  "last_sale": [
+   null
+  ],
+  "listings": [
+   4
+  ],
+  "tickets": [
+   7
+  ]
+ },
+ "stamps": [
+  "2026-12-30T12:20:03+00:00"
+ ],
+ "types": {
+  "GA (After 12:30AM)": {
+   "all_in": [
+    null
+   ],
+   "ask": [
+    null
+   ],
+   "ask_qty": [
+    null
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 1,
+   "listings": [
+    0
+   ],
+   "qty": [
+    0
+   ],
+   "uqid": "13d22d41-8874-4861-90a7-68d7d84af97d"
+  },
+  "General Admission": {
+   "all_in": [
+    155
+   ],
+   "ask": [
+    150
+   ],
+   "ask_qty": [
+    1
+   ],
+   "bid": [
+    null
+   ],
+   "bid_qty": [
+    null
+   ],
+   "linked_count": 1,
+   "listings": [
+    4
+   ],
+   "qty": [
+    7
+   ],
+   "uqid": "9a87a234-832c-42b0-8b68-a5e5731fe546"
+  }
+ }
+}
