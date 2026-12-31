@@ -8,7 +8,10 @@
    0,
    0,
    0,
-   0
+   0,
+   86,
+   86,
+   86
   ],
   "bidders": [
    0,
@@ -18,9 +21,15 @@
    0,
    0,
    0,
-   0
+   0,
+   1,
+   1,
+   1
   ],
   "fair": [
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -38,9 +47,15 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "last_sale": [
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -58,9 +73,15 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "tickets": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -79,11 +100,17 @@
   "2026-12-29T16:29:57+00:00",
   "2026-12-29T22:42:46+00:00",
   "2026-12-30T03:29:11+00:00",
-  "2026-12-30T11:47:38+00:00"
+  "2026-12-30T11:47:38+00:00",
+  "2026-12-30T23:45:59+00:00",
+  "2026-12-31T01:01:35+00:00",
+  "2026-12-31T07:55:07+00:00"
  ],
  "types": {
   "GA (5 Hour Open Bar)": {
    "all_in": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -101,9 +128,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -121,7 +154,10 @@
     null,
     null,
     null,
-    null
+    null,
+    90,
+    90,
+    90
    ],
    "bid_qty": [
     null,
@@ -131,7 +167,10 @@
     null,
     null,
     null,
-    null
+    null,
+    1,
+    1,
+    1
    ],
    "linked_count": 1,
    "listings": [
@@ -142,9 +181,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -165,9 +210,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -185,6 +236,9 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
@@ -195,9 +249,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -216,9 +276,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,

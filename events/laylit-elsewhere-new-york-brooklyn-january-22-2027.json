@@ -16,9 +16,15 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -52,9 +58,15 @@
    null,
    null,
    null,
+   null,
+   null,
+   null,
    null
   ],
   "high": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -88,6 +100,9 @@
    null,
    null,
    null,
+   null,
+   null,
+   null,
    null
   ],
   "listings": [
@@ -106,9 +121,15 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "tickets": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -143,11 +164,17 @@
   "2026-12-29T16:29:46+00:00",
   "2026-12-29T22:42:34+00:00",
   "2026-12-30T03:28:59+00:00",
-  "2026-12-30T11:47:26+00:00"
+  "2026-12-30T11:47:26+00:00",
+  "2026-12-30T23:45:48+00:00",
+  "2026-12-31T01:01:23+00:00",
+  "2026-12-31T07:54:54+00:00"
  ],
  "types": {
   "GA (After 10:30PM)": {
    "all_in": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -181,9 +208,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -217,9 +250,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -254,9 +293,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -293,9 +338,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -329,6 +380,9 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
@@ -347,9 +401,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -384,9 +444,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,

@@ -8,9 +8,15 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
    0
   ],
   "bidders": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -28,6 +34,9 @@
    null,
    null,
    null,
+   null,
+   null,
+   null,
    null
   ],
   "high": [
@@ -38,9 +47,15 @@
    83,
    73,
    62,
+   62,
+   62,
+   62,
    62
   ],
   "last_sale": [
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -58,7 +73,10 @@
    2,
    2,
    2,
-   2
+   2,
+   2,
+   2,
+   1
   ],
   "tickets": [
    5,
@@ -68,7 +86,10 @@
    7,
    7,
    7,
-   7
+   7,
+   6,
+   6,
+   3
   ]
  },
  "stamps": [
@@ -79,11 +100,17 @@
   "2026-12-29T16:29:25+00:00",
   "2026-12-29T22:42:13+00:00",
   "2026-12-30T03:28:36+00:00",
-  "2026-12-30T11:47:03+00:00"
+  "2026-12-30T11:47:03+00:00",
+  "2026-12-30T23:45:27+00:00",
+  "2026-12-31T01:01:01+00:00",
+  "2026-12-31T07:54:31+00:00"
  ],
  "types": {
   "All Access Late Admission": {
    "all_in": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -101,9 +128,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -121,9 +154,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -142,9 +181,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -165,9 +210,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -185,6 +236,9 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
@@ -195,9 +249,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -216,9 +276,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -239,9 +305,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -259,6 +331,9 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid": [
@@ -269,9 +344,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -290,9 +371,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -313,6 +400,9 @@
     82,
     62,
     62,
+    62,
+    62,
+    62,
     62
    ],
    "ask": [
@@ -321,6 +411,9 @@
     80,
     80,
     79,
+    60,
+    60,
+    60,
     60,
     60,
     60
@@ -333,9 +426,15 @@
     4,
     4,
     4,
-    4
+    4,
+    3,
+    3,
+    3
    ],
    "bid": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -346,6 +445,9 @@
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -364,7 +466,10 @@
     2,
     2,
     2,
-    2
+    2,
+    2,
+    2,
+    1
    ],
    "qty": [
     5,
@@ -374,12 +479,18 @@
     7,
     7,
     7,
-    7
+    7,
+    6,
+    6,
+    3
    ],
    "uqid": "a8a774e0-ff37-498d-968b-5b16c6884481"
   },
   "MFAW Club VIP": {
    "all_in": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -397,9 +508,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "ask_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -417,9 +534,15 @@
     null,
     null,
     null,
+    null,
+    null,
+    null,
     null
    ],
    "bid_qty": [
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -438,9 +561,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "qty": [
+    0,
+    0,
+    0,
     0,
     0,
     0,
